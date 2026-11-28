@@ -1,0 +1,551 @@
+{
+  "nav": {
+    "brand": "Anas Al-Taib",
+    "monogram": "AT //",
+    "availability": "Available for Q4/2026 Architecture",
+    "availabilityShort": "Available",
+    "home": "Home",
+    "about": "About",
+    "skills": "Architecture",
+    "services": "Services",
+    "portfolio": "Selected Work",
+    "contact": "Contact",
+    "command": "Command",
+    "toggleTheme": "Toggle color theme"
+  },
+  "common": {
+    "exploreWorks": "Explore Selected Works",
+    "bookConsultation": "WhatsApp Consultation",
+    "learnMore": "Inspect Brief",
+    "viewDemo": "Live Preview",
+    "openLive": "Open Live Site",
+    "viewCode": "GitHub Source",
+    "inspectArchitecture": "Inspect Architecture",
+    "requestDemo": "Request Live Demo",
+    "featured": "Flagship",
+    "backToServices": "All Services",
+    "close": "Close",
+    "copied": "Copied to clipboard",
+    "copyEmail": "Copy Email",
+    "noResults": "No matching commands or systems found."
+  },
+  "commandPalette": {
+    "placeholder": "Search commands, projects, or architectures...",
+    "navGroup": "Navigation",
+    "flagshipsGroup": "Flagship Systems",
+    "projectsGroup": "Curated Works (14)",
+    "actionsGroup": "Quick Actions",
+    "toggleLang": "Switch Language to العربية",
+    "toggleTheme": "Toggle Dark / Light Theme",
+    "copyEmail": "Copy Email (anasaltaib96@gmail.com)",
+    "downloadCV": "Download Resume PDF",
+    "whatsapp": "Launch Direct WhatsApp (+967 772 692 608)",
+    "hint": "Navigate with ↑↓ · Enter to execute · ESC to close"
+  },
+  "modals": {
+    "architectureTitle": "System Architecture Blueprint",
+    "flowLabel": "Interactive System Flow",
+    "challengeLabel": "Engineering Challenge",
+    "solutionLabel": "Architectural Solution",
+    "benchmarksLabel": "Verified Telemetry & Specs",
+    "livePreviewTitle": "Responsive Live Preview",
+    "desktop": "Desktop 100%",
+    "tablet": "Tablet 768px",
+    "mobile": "Mobile 375px",
+    "openExternal": "Open in New Tab",
+    "iframeNotice": "If the external host restricts embedded framing, use Open in New Tab above.",
+    "internalBlueprintNote": "Private production repository — interactive architecture simulation active below."
+  },
+  "home": {
+    "telemetryLocation": "SANA'A, YE [15.3694° N, 44.1910° E]",
+    "telemetryTimeLabel": "LIVE TIME",
+    "telemetryRole": "FULL-STACK ENGINEER & UI/UX ARCHITECT",
+    "headlinePrefix": "Engineering",
+    "headlineAccent": "high-concurrency systems",
+    "headlineSuffix": "& luxury digital interfaces.",
+    "subtext": "Full-Stack Web Engineer & UI/UX Architect crafting resilient Node.js/PostgreSQL backends and precision bilingual React applications.",
+    "profileRole": "Principal Web Architect",
+    "profileSub": "React 19 · TypeScript · Node.js · PostgreSQL",
+    "metrics": {
+      "experienceValue": "3+",
+      "experienceLabel": "Years Production Engineering",
+      "concurrencyValue": "1,000+",
+      "concurrencyLabel": "Concurrent VUs Load-Tested",
+      "systemsValue": "40+",
+      "systemsLabel": "Delivered Web Systems",
+      "latencyValue": "p95 < 25ms",
+      "latencyLabel": "API Response Latency"
+    },
+    "spotlight": {
+      "title": "Flagship Engineering Case Studies",
+      "subtitle": "Production-grade architectures engineered for 1,000+ concurrent users, offline-first persistence, and royal RTL digital experiences.",
+      "viewArchive": "View All 14 Curated Works"
+    },
+    "domainsPreview": {
+      "title": "Core Architectural Domains",
+      "subtitle": "Full-lifecycle engineering uniting distributed backend stability with editorial interface precision.",
+      "cards": [
+        {
+          "index": "01",
+          "title": "Frontend & Interactive UI",
+          "description": "React 19, TypeScript, Tailwind CSS, and native RTL/LTR bilingual typography engineered for zero layout shift.",
+          "linkText": "Explore Architecture Matrix",
+          "to": "/skills"
+        },
+        {
+          "index": "02",
+          "title": "High-Concurrency Backends",
+          "description": "Clustered Node.js 22 APIs, hash-partitioned PostgreSQL 18 schemas, Redis/BullMQ queues, and AES-256-GCM security.",
+          "linkText": "Inspect Flagship Systems",
+          "to": "/portfolio"
+        },
+        {
+          "index": "03",
+          "title": "Design Systems & Services",
+          "description": "Bespoke UI/UX architecture, Figma token pipelines, interactive configurators, and k6 load-testing verification.",
+          "linkText": "View Engineering Services",
+          "to": "/services"
+        }
+      ]
+    }
+  },
+  "about": {
+    "title": "Executive Engineering Dossier",
+    "subtitle": "Systems architecture, partitioned databases, and bespoke RTL/LTR product interfaces.",
+    "heading": "Bridging distributed backend resilience with Swiss-grade interface craftsmanship.",
+    "description1": "I'm Anas Al-Taib, a Full-Stack Web Engineer and UI/UX Architect holding a B.Sc. in Computer Science from Sana'a University, with over 3 years of production experience delivering scalable web platforms and design-led digital products.",
+    "description2": "From engineering hash-partitioned PostgreSQL clusters tested at 1,000+ concurrent users to crafting luxury RTL Arabic hospitality interfaces and automated booking engines, every system is built for measurable speed, reliability, and clarity.",
+    "downloadCV": "Download Resume (PDF)",
+    "metadata": {
+      "title": "Verified Credentials",
+      "degreeLabel": "Degree",
+      "degreeValue": "B.Sc. in Computer Science — Sana'a University",
+      "roleLabel": "Discipline",
+      "roleValue": "Full-Stack Web Engineer & UI/UX Architect",
+      "locationLabel": "Base",
+      "locationValue": "Sana'a, Yemen (UTC+3)",
+      "languagesLabel": "Languages",
+      "languagesValue": "Arabic (Native), English (Professional)",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone / WhatsApp"
+    },
+    "pillars": {
+      "concurrency": {
+        "title": "High-Concurrency Architecture",
+        "description": "Node.js PM2 clusters, PgBouncer pooling, hash-partitioned PostgreSQL tables, and BullMQ background queues."
+      },
+      "rtl": {
+        "title": "Bilingual RTL/LTR Precision",
+        "description": "Logical CSS grid architecture pairing Syne & Plus Jakarta Sans with Readex Pro for effortless Arabic/English parity."
+      },
+      "performance": {
+        "title": "Sub-25ms & Offline-First",
+        "description": "IndexedDB answer persistence, lean Tailwind bundles, and k6 stress-verified API endpoints."
+      },
+      "designSystems": {
+        "title": "Zero-Slop Design Systems",
+        "description": "Intentional typography, dark obsidian surfaces, hairline borders, and tactile component physics."
+      }
+    }
+  },
+  "skills": {
+    "title": "Interactive Architecture Matrix",
+    "description": "Click any technology filter below to trace which curated systems in the portfolio utilize it in production.",
+    "filterLabel": "Interactive Stack Tracer",
+    "filterAll": "All Domains",
+    "matchingProjectsLabel": "Systems Powered by",
+    "domains": {
+      "frontend": {
+        "index": "01",
+        "title": "Frontend & Interactive UI",
+        "items": [
+          "React 19",
+          "TypeScript",
+          "JavaScript (ES6+)",
+          "Tailwind CSS",
+          "Vite",
+          "HTML5 / CSS3 Architecture",
+          "Framer Motion / GSAP",
+          "RTL/LTR Bilingual Architecture"
+        ]
+      },
+      "backend": {
+        "index": "02",
+        "title": "Backend, Data & High-Concurrency",
+        "items": [
+          "Node.js",
+          "Express.js",
+          "PostgreSQL (Partitioned Schemas)",
+          "Prisma ORM",
+          "Redis & BullMQ Queues",
+          "RESTful APIs",
+          "Docker & Nginx",
+          "JWT & AES-256-GCM Security"
+        ]
+      },
+      "design": {
+        "index": "03",
+        "title": "UI/UX & Design Systems",
+        "items": [
+          "Figma (Design Systems & Interactive Prototypes)",
+          "Wireframing & User Flows",
+          "Adobe Photoshop",
+          "Adobe Illustrator",
+          "Editorial Typography & Color Theory"
+        ]
+      },
+      "reliability": {
+        "index": "04",
+        "title": "Performance, DevOps & QA",
+        "items": [
+          "k6 Load & Stress Testing",
+          "Core Web Vitals Optimization",
+          "Offline-First Resilience",
+          "Git / GitHub Workflow",
+          "Technical SEO"
+        ]
+      }
+    },
+    "principles": {
+      "growth": {
+        "title": "Architecture Before Code",
+        "description": "Modeling database partitions, cache invalidation, and failure recovery prior to component implementation."
+      },
+      "craft": {
+        "title": "Zero-Slop Craftsmanship",
+        "description": "Eliminating decorative bloat in favor of crisp contrast, predictable spacing, and tactile micro-states."
+      },
+      "ownership": {
+        "title": "Full-Lifecycle Ownership",
+        "description": "Accountable from Figma design tokens and API contracts through k6 load verification and production rollout."
+      }
+    },
+    "cta": {
+      "text": "Ready to deploy this engineering architecture on your next platform or redesign?",
+      "button": "Launch Project Configurator"
+    }
+  },
+  "services": {
+    "title": "Engineering Services",
+    "description": "Structured technical engagements engineered for scalability, visual authority, and rapid conversion.",
+    "items": {
+      "webDevelopment": {
+        "number": "01",
+        "title": "Full-Stack Web Application Engineering",
+        "description": "End-to-end React, TypeScript, Node.js, and PostgreSQL systems engineered for high concurrency and low latency.",
+        "detailedDescription": "Full lifecycle engineering of custom web platforms built on modern React frontends and resilient Node.js/PostgreSQL backends. Designed with strict type safety, modular APIs, queue-backed background processing, and production telemetry.",
+        "features": [
+          "React 19 & TypeScript application architecture",
+          "Node.js / Express REST APIs & Prisma ORM",
+          "Hash-partitioned PostgreSQL schema design",
+          "Redis caching & BullMQ background queues",
+          "JWT authentication & AES-256-GCM encryption",
+          "Dockerized deployment & Nginx reverse proxy"
+        ],
+        "stack": ["React 19", "TypeScript", "Node.js", "PostgreSQL", "Prisma", "Redis", "Docker"],
+        "process": [
+          { "step": "Domain & Schema Modeling", "description": "Mapping user workflows, concurrency requirements, and normalized database schemas." },
+          { "step": "API & Frontend Architecture", "description": "Building modular React interfaces alongside typed REST endpoints." },
+          { "step": "Load & Security Hardening", "description": "Stress testing endpoints with k6, tightening auth boundaries, and tuning query latencies." },
+          { "step": "Production Release", "description": "Zero-downtime container deployment with monitoring and clean handover." }
+        ],
+        "faq": [
+          { "q": "Do you architect both frontend and backend?", "a": "Yes. I engineer the complete stack from partitioned PostgreSQL schemas and Node.js APIs to responsive React/Tailwind interfaces." },
+          { "q": "How is code quality maintained?", "a": "Modular data separation, strict component boundaries, zero-warning production builds, and k6 stress verification." }
+        ]
+      },
+      "uiuxDesign": {
+        "number": "02",
+        "title": "UI/UX Architecture & Design Systems",
+        "description": "Editorial design systems, interactive Figma prototypes, and Tailwind token architectures built without AI clutter.",
+        "detailedDescription": "Strategic product design that eliminates generic templates. I craft high-contrast color hierarchies, disciplined typographic scales, and reusable Figma-to-Tailwind token libraries ready for engineering implementation.",
+        "features": [
+          "Interactive Figma prototypes & user flows",
+          "Multi-theme (Obsidian Dark / Paper Light) tokens",
+          "Bespoke editorial typography & visual hierarchy",
+          "Accessible WCAG AA contrast & keyboard states",
+          "Reusable Tailwind CSS component specifications",
+          "Spotlight & tactile micro-interaction patterns"
+        ],
+        "stack": ["Figma", "Tailwind CSS", "Design Tokens", "WCAG AA", "Adobe Illustrator"],
+        "process": [
+          { "step": "Product Audit & Flows", "description": "Identifying friction points and structuring clear user journeys." },
+          { "step": "Wireframe Blueprint", "description": "Rapid structural layouts focused on information hierarchy." },
+          { "step": "Visual System Design", "description": "Establishing palette tokens, typography, and surface elevation rules." },
+          { "step": "Developer Handoff", "description": "Delivering production-ready Figma specs or live React/Tailwind code." }
+        ],
+        "faq": [
+          { "q": "Can you overhaul an existing cluttered site?", "a": "Yes. I audit existing bottlenecks, eliminate legacy CSS bloat, and migrate interfaces cleanly into Tailwind CSS." },
+          { "q": "Do designs support Arabic & English natively?", "a": "Every design system is engineered with full RTL and LTR parity from day one." }
+        ]
+      },
+      "responsiveDesign": {
+        "number": "03",
+        "title": "Responsive & RTL-First Frontends",
+        "description": "Precision bilingual (Arabic/English) interfaces built with logical CSS, zero layout shift, and fluid viewport stability.",
+        "detailedDescription": "Modern bilingual web products require native RTL/LTR craftsmanship rather than mirrored afterthoughts. I engineer responsive layouts using logical properties, paired Arabic/Latin webfonts, and strict mobile-to-desktop grid discipline.",
+        "features": [
+          "True bidirectional RTL/LTR layout switching",
+          "Paired Arabic (Readex Pro) & Latin (Syne) type",
+          "Mobile-first responsive grids (375px to 1440px+)",
+          "Zero cumulative layout shift (CLS) discipline",
+          "Cross-browser & touch-target ergonomics",
+          "Dynamic theme switching (Dark Obsidian / Light)"
+        ],
+        "stack": ["Tailwind CSS", "React", "Readex Pro", "CSS Grid", "Logical Properties"],
+        "process": [
+          { "step": "Viewport & Breakpoint Audit", "description": "Mapping mobile, tablet, and desktop layout behavior." },
+          { "step": "Bilingual Type Pairing", "description": "Calibrating Arabic and Latin font metrics for balanced rhythm." },
+          { "step": "Responsive Grid Assembly", "description": "Implementing fluid Tailwind grids without overflow bugs." },
+          { "step": "Multi-Viewport QA", "description": "Verifying rendering across 375px, 768px, and 1440px screens." }
+        ],
+        "faq": [
+          { "q": "How do you manage Arabic & English switching?", "a": "Via centralized context updating dir='rtl'/'ltr', lang attributes, and parity-checked JSON dictionaries." }
+        ]
+      },
+      "ecommerce": {
+        "number": "04",
+        "title": "High-Conversion E-Commerce & Booking Systems",
+        "description": "Digital storefronts, real-time package cost configurators, and structured WhatsApp/payment dispatch flows.",
+        "detailedDescription": "Tailored commerce and VIP hospitality booking platforms designed to convert visitors into confirmed orders. Includes interactive package configurators, real-time filtering, streamlined checkout flows, and automated WhatsApp order payloads.",
+        "features": [
+          "Interactive pricing & event package configurators",
+          "Dynamic product filtering & category architecture",
+          "Automated structured WhatsApp booking integration",
+          "Mobile-first product galleries & crisp imagery",
+          "Admin analytics & inventory dashboard UI",
+          "Conversion-focused CTA placement"
+        ],
+        "stack": ["React", "Tailwind CSS", "Interactive State", "WhatsApp API Flow", "Analytics UI"],
+        "process": [
+          { "step": "Conversion Mapping", "description": "Structuring product discovery and minimizing checkout steps." },
+          { "step": "Interactive Configurator", "description": "Building real-time pricing or filtering state engines." },
+          { "step": "Order Dispatch Integration", "description": "Connecting structured WhatsApp or API order endpoints." },
+          { "step": "Speed & Funnel Audit", "description": "Validating mobile usability and instant interaction feedback." }
+        ],
+        "faq": [
+          { "q": "Can custom quotes route straight to WhatsApp?", "a": "Yes. Configurators compile itemized summaries directly into pre-filled WhatsApp dispatch messages." }
+        ]
+      },
+      "seo": {
+        "number": "05",
+        "title": "Performance Optimization & Load Resilience",
+        "description": "k6 load testing, Core Web Vitals tuning, bundle slimming, and offline-first persistence for unstable networks.",
+        "detailedDescription": "Performance engineering focused on real-world reliability. From eliminating megabytes of unused CSS and optimizing asset delivery to running k6 stress benchmarks and implementing offline-first client synchronization.",
+        "features": [
+          "k6 concurrency & stress testing benchmarks",
+          "Legacy CSS removal & Tailwind purging",
+          "Core Web Vitals (LCP, CLS, INP) optimization",
+          "Offline-first local persistence & retry queues",
+          "PostgreSQL indexing & query latency tuning",
+          "Semantic HTML5 & technical SEO metadata"
+        ],
+        "stack": ["k6", "PostgreSQL", "Redis", "Core Web Vitals", "Webpack / Vite"],
+        "process": [
+          { "step": "Baseline Profiling", "description": "Measuring bundle weight, render bottlenecks, and API p95 latency." },
+          { "step": "Payload & Query Pruning", "description": "Removing bloat, adding indexes, and caching hot reads." },
+          { "step": "Stress Simulation", "description": "Running concurrent virtual user scenarios to expose failure modes." },
+          { "step": "Verification Report", "description": "Confirming latency targets and zero-error stability." }
+        ],
+        "faq": [
+          { "q": "What bottlenecks do you resolve?", "a": "Slow React re-renders, bloated CSS bundles, unindexed database queries, and crashing peak traffic spikes." }
+        ]
+      },
+      "maintenance": {
+        "number": "06",
+        "title": "System Refactoring & Technical Maintenance",
+        "description": "Surgical modernization of legacy React codebases, CSS-to-Tailwind migrations, and architectural cleanup.",
+        "detailedDescription": "Transform aging or AI-templated web projects into clean, modular production systems. I audit technical debt, curate bloated features, migrate monolithic stylesheets to Tailwind CSS, and establish predictable component architecture.",
+        "features": [
+          "Monolithic CSS to Tailwind CSS migration",
+          "React component refactoring & state cleanup",
+          "Broken link, asset, and localization auditing",
+          "Dependency upgrades & build pipeline fixes",
+          "Accessibility & contrast remediation",
+          "Ongoing feature iterations & technical support"
+        ],
+        "stack": ["React", "Tailwind CSS", "ES6+", "Webpack", "Git"],
+        "process": [
+          { "step": "Codebase Audit", "description": "Mapping dead code, duplicate data, and styling debt." },
+          { "step": "Incremental Migration", "description": "Replacing fragile modules while preserving live routes." },
+          { "step": "Contract Verification", "description": "Testing production builds, responsiveness, and translations." },
+          { "step": "Clean Handover", "description": "Delivering maintainable structure ready for future scaling." }
+        ],
+        "faq": [
+          { "q": "Can you modernize an existing CRA project?", "a": "Yes. I migrate Create React App codebases cleanly to Tailwind v3 with modular data files and zero-warning builds." }
+        ]
+      }
+    },
+    "pipeline": {
+      "title": "Engineering Delivery Pipeline",
+      "steps": [
+        { "number": "01", "title": "Architecture & Discovery", "description": "Auditing business constraints, concurrency targets, and domain data boundaries." },
+        { "number": "02", "title": "System & UI Blueprint", "description": "Establishing design tokens, RTL/LTR typography, and modular component specs." },
+        { "number": "03", "title": "Full-Stack Implementation", "description": "Shipping clean React/Tailwind interfaces integrated with resilient APIs and schemas." },
+        { "number": "04", "title": "Verification & Launch", "description": "Testing build integrity, viewport breakpoints, and performance under load." }
+      ]
+    },
+    "detail": {
+      "overview": "Architectural Overview",
+      "deliverables": "Key Deliverables",
+      "stack": "Core Stack",
+      "process": "Execution Workflow",
+      "faqTitle": "Technical FAQ",
+      "bookTitle": "Ready to Scope This Engagement?",
+      "bookDesc": "Configure your project parameters or reach out directly via WhatsApp.",
+      "notFoundTitle": "Service Brief Not Found",
+      "notFoundDesc": "The requested service specification does not exist or has been archived."
+    },
+    "cta": {
+      "title": "Have an Architectural Challenge?",
+      "description": "Configure your scope, target modules, and budget tier in under 60 seconds.",
+      "primary": "Launch Project Configurator",
+      "secondary": "Explore Selected Works"
+    }
+  },
+  "portfolio": {
+    "title": "Selected Engineering Works",
+    "description": "Two flagship production architectures paired with 12 elite curated works across dashboards, EdTech, FinTech, and luxury commerce.",
+    "flagshipLabel": "Flagship Case Studies",
+    "curatedLabel": "Curated Works Archive — 12 Selected",
+    "filters": {
+      "all": "All Selected Works",
+      "fullstack": "Flagship Systems",
+      "dashboard": "Dashboards",
+      "web": "Web Platforms",
+      "ecommerce": "E-Commerce",
+      "design": "Brand & UI"
+    },
+    "projects": {
+      "eduexam-platform": {
+        "title": "EduExam (Tafawwuq) — High-Concurrency Online Examination Platform",
+        "description": "Enterprise-grade online examination platform engineered for high concurrency (tested at 1,000+ concurrent VUs with zero 5xx errors and p95 < 25ms latency) and offline-first resilience. Built with React, TypeScript, Node.js cluster architecture, hash-partitioned PostgreSQL tables, Prisma, Redis/BullMQ grading queues, and zero-leak cryptographic security."
+      },
+      "diafat-alrowqan": {
+        "title": "Diafat Al-Rowqan — Luxury Saudi VIP Hospitality Platform & Event Configurator",
+        "description": "Bespoke luxury web application for VIP Saudi hospitality and royal events. Features an editorial RTL Arabic design system (Royal Navy & Luminous Gold palette), smooth inertial scrolling, an interactive real-time Majlis & event cost configurator, and automated formatted WhatsApp booking integration."
+      },
+      "productly-dashboard": {
+        "title": "Productly Business & E-Commerce Dashboard",
+        "description": "Executive SaaS analytics dashboard presenting sales velocity, expense ledgers, active cohort metrics, and multi-quarter financial performance KPIs."
+      },
+      "vision-ui-dashboard": {
+        "title": "Vision UI Arabic RTL Admin Control Panel",
+        "description": "Modern Arabic-first administrative control panel engineered with structured data reporting widgets, KPI tracking, and clear dark-surface hierarchy."
+      },
+      "yemeni-authentic-coffee": {
+        "title": "Yemeni Authentic Coffee Heritage Brand",
+        "description": "Luxury specialty coffee digital storefront showcasing Yemeni heritage beans, origin storytelling, and refined editorial product presentation."
+      },
+      "webdevpro-academy": {
+        "title": "WebDevPro Interactive EdTech Academy",
+        "description": "Project-based engineering education platform featuring structured curriculum tracks, interactive module discovery, and modern EdTech navigation."
+      },
+      "gamepro-platform": {
+        "title": "GamePro Arabic Gaming Community Hub",
+        "description": "High-contrast Arabic gaming portal featuring dynamic catalog browsing, genre filtering, and community support architecture."
+      },
+      "dentalcare-clinic": {
+        "title": "DentalCare Modern Clinic & Appointment System",
+        "description": "Patient-centric healthcare and dental clinic interface featuring specialist profiles, service breakdowns, and streamlined appointment booking."
+      },
+      "cpa-advisory-firm": {
+        "title": "Elite CPA Financial & Auditing Advisory Firm (v7)",
+        "description": "Corporate FinTech and certified public accounting portal tailored for Arabic enterprise clients with executive trust signals and service clarity."
+      },
+      "techserve-solutions": {
+        "title": "TechServe B2B Integrated Digital Solutions (v5)",
+        "description": "B2B technology consultancy landing platform built with Tailwind CSS, showcasing enterprise software, cloud integration, and digital transformation."
+      },
+      "creative-ads-agency": {
+        "title": "Creative Advertising & Print Production Agency (v3)",
+        "description": "Visual identity and large-format advertising agency showcase featuring bold editorial hierarchy and tailored service catalogs."
+      },
+      "nike-athletic-store": {
+        "title": "Nike Futuristic Athletic Footwear Store",
+        "description": "Performance-driven e-commerce footwear showcase with dynamic product cards, interactive cart state, and modern sneaker merchandising."
+      },
+      "world-travel-agency": {
+        "title": "World Exploration Travel & Destination Platform",
+        "description": "Destination discovery and custom itinerary web platform built with responsive React grids and package filtering."
+      },
+      "yemeni-heritage-restaurant": {
+        "title": "Yemeni Traditional Heritage Restaurant",
+        "description": "Cultural dining and restaurant showcase combining authentic culinary storytelling with interactive menu exploration."
+      }
+    },
+    "cta": {
+      "title": "Looking for Similar Engineering Depth?",
+      "description": "Scope your system architecture, modules, and delivery tier in our interactive project configurator.",
+      "button": "Launch Project Configurator"
+    }
+  },
+  "contact": {
+    "title": "Interactive Project Scope Configurator",
+    "description": "Configure your system architecture, select technical modules, and generate a structured engineering brief ready for instant dispatch.",
+    "info": {
+      "locationLabel": "Base",
+      "locationValue": "Sana'a, Yemen",
+      "emailLabel": "Email (Click to Copy)",
+      "emailValue": "anasaltaib96@gmail.com",
+      "phoneLabel": "Phone / WhatsApp",
+      "phoneValue": "+967 772 692 608",
+      "hoursLabel": "Availability",
+      "hoursValue": "Daily: 9:00 AM – 6:00 PM (UTC+3)"
+    },
+    "configurator": {
+      "step1Title": "01 // Select System Type",
+      "systemTypes": [
+        "Full-Stack Web Platform",
+        "Luxury Brand / Hospitality App",
+        "Admin & Analytics Dashboard",
+        "E-Commerce Store",
+        "UI/UX Design System & Refactor"
+      ],
+      "step2Title": "02 // Select Technical Modules",
+      "modules": [
+        "Bilingual RTL/LTR Architecture",
+        "High-Concurrency Backend & DB",
+        "Interactive Calculator / Configurator",
+        "Custom Animations & Bento UI",
+        "SEO & Core Web Vitals Optimization"
+      ],
+      "step3Title": "03 // Target Budget Tier & Timeline",
+      "budgetLabel": "Budget Tier",
+      "budgets": ["$500–$1.5K", "$1.5K–$4K", "$4K–$8K", "$8K+ Enterprise"],
+      "timelineLabel": "Target Timeline",
+      "timelines": ["2–4 Weeks", "1–2 Months", "3+ Months", "Flexible"],
+      "step4Title": "04 // Client Details & Brief Dispatch",
+      "nameLabel": "Full Name *",
+      "namePlaceholder": "Enter your full name",
+      "emailLabel": "Email Address *",
+      "emailPlaceholder": "name@company.com",
+      "notesLabel": "Project Goals & Architecture Notes *",
+      "notesPlaceholder": "Describe key workflows, user scale, or reference systems...",
+      "previewTitle": "Live Engineering Brief Preview",
+      "copyBrief": "Copy Brief",
+      "submit": "Lock & Prepare Dispatch",
+      "errors": {
+        "name": "Please enter your full name (at least 2 characters).",
+        "email": "Please enter a valid email address.",
+        "notes": "Please provide brief project notes (at least 10 characters)."
+      },
+      "confirmedBadge": "ENGINEERING BRIEF LOCKED // READY FOR DISPATCH",
+      "confirmedTitle": "Project scope validated and formatted.",
+      "confirmedSubtitle": "Dispatch this exact brief via WhatsApp or pre-filled Email:",
+      "sendWhatsApp": "Send via WhatsApp",
+      "sendEmail": "Send via Email",
+      "editBrief": "Modify Configuration"
+    }
+  },
+  "footer": {
+    "description": "Full-Stack Web Engineer & UI/UX Architect engineering high-concurrency platforms and precision bilingual digital products.",
+    "quickLinks": "Navigation",
+    "services": "Capabilities",
+    "contactInfo": "Command Contact",
+    "copyright": "All rights reserved.",
+    "backToTop": "Top",
+    "whatsappLabel": "Direct WhatsApp",
+    "liveTimeLabel": "Sana'a Local (UTC+3)"
+  }
+}

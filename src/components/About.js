@@ -1,0 +1,218 @@
+import React from 'react';
+import {
+  Copy,
+  Cpu,
+  Download,
+  Gauge,
+  Languages,
+  Layers,
+  MessageSquare,
+} from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
+import { useUI } from '../context/UIContext';
+import SpotlightCard from './SpotlightCard';
+
+const About = () => {
+  const { t, isRTL } = useLanguage();
+  const { copyToClipboard } = useUI();
+
+  const metadataRows = [
+    { label: t.about.metadata.degreeLabel, value: t.about.metadata.degreeValue },
+    { label: t.about.metadata.roleLabel, value: t.about.metadata.roleValue },
+    { label: t.about.metadata.locationLabel, value: t.about.metadata.locationValue },
+    { label: t.about.metadata.languagesLabel, value: t.about.metadata.languagesValue },
+  ];
+
+  const pillars = [
+    {
+      index: '01',
+      icon: Cpu,
+      title: t.about.pillars.concurrency.title,
+      description: t.about.pillars.concurrency.description,
+    },
+    {
+      index: '02',
+      icon: Languages,
+      title: t.about.pillars.rtl.title,
+      description: t.about.pillars.rtl.description,
+    },
+    {
+      index: '03',
+      icon: Gauge,
+      title: t.about.pillars.performance.title,
+      description: t.about.pillars.performance.description,
+    },
+    {
+      index: '04',
+      icon: Layers,
+      title: t.about.pillars.designSystems.title,
+      description: t.about.pillars.designSystems.description,
+    },
+  ];
+
+  return (
+    <section
+      id="about"
+      dir={isRTL ? 'rtl' : 'ltr'}
+      className="pt-28 pb-20 max-w-6xl mx-auto px-4 sm:px-6"
+    >
+      <div className="max-w-3xl animate-reveal">
+        <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#E07A38]">
+          02 {'//'} {t.nav.about}
+        </span>
+        <h1 className="mt-2 font-display text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.12] text-[#0E1015] dark:text-[#F4F3EF]">
+          {t.about.title}
+        </h1>
+        <p className="mt-4 text-base sm:text-lg text-[#525663] dark:text-[#8E929F] leading-relaxed">
+          {t.about.subtitle}
+        </p>
+      </div>
+
+      {/* Executive Engineering Dossier */}
+      <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div className="lg:col-span-5 space-y-5">
+          <SpotlightCard className="rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-4 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)]">
+            <div className="aspect-[4/4.2] w-full overflow-hidden rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#07080A]">
+              <img
+                src="/images/anas.png"
+                alt={t.nav.brand}
+                className="h-full w-full object-cover object-top"
+              />
+            </div>
+
+            <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <a
+                href={`${process.env.PUBLIC_URL}/AnasAl-taibCV.pdf`}
+                download
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-4 py-2.5 text-xs font-semibold text-[#07080A] whitespace-nowrap active:scale-[0.98] transition-all"
+              >
+                <Download className="h-3.5 w-3.5" />
+                <span>{t.about.downloadCV}</span>
+              </a>
+
+              <a
+                href="https://wa.me/967772692608"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#F6F4EE] dark:bg-[#14171F] px-4 py-2.5 text-xs font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 whitespace-nowrap active:scale-[0.98] transition-all"
+              >
+                <MessageSquare className="h-3.5 w-3.5 text-[#E07A38]" />
+                <span>{t.common.bookConsultation}</span>
+              </a>
+            </div>
+          </SpotlightCard>
+
+          {/* Verified Credentials & 1-Click Copyable Contact Card */}
+          <SpotlightCard className="rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-5 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)]">
+            <h2 className="font-mono text-xs uppercase tracking-wider text-[#E07A38]">
+              {t.about.metadata.title}
+            </h2>
+
+            <dl className="mt-4 divide-y divide-black/[0.07] dark:divide-white/[0.07]">
+              {metadataRows.map((row) => (
+                <div
+                  key={row.label}
+                  className="py-2.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 text-xs sm:text-sm"
+                >
+                  <dt className="font-mono text-[#525663] dark:text-[#8E929F]">
+                    {row.label}
+                  </dt>
+                  <dd className="font-medium text-[#0E1015] dark:text-[#F4F3EF] sm:text-end">
+                    {row.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+
+            {/* Copyable Contact Pills */}
+            <div className="mt-4 space-y-2 border-t border-black/[0.07] dark:border-white/[0.07] pt-4">
+              <button
+                type="button"
+                onClick={() =>
+                  copyToClipboard(
+                    'anasaltaib96@gmail.com',
+                    `${t.common.copied}: anasaltaib96@gmail.com`
+                  )
+                }
+                className="flex w-full items-center justify-between gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-2 font-mono text-xs text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/55 active:scale-[0.99] transition-all"
+              >
+                <span className="text-[#525663] dark:text-[#8E929F]">
+                  {t.about.metadata.emailLabel}:
+                </span>
+                <span className="inline-flex items-center gap-1.5 text-[#E07A38]">
+                  <span>anasaltaib96@gmail.com</span>
+                  <Copy className="h-3.5 w-3.5" />
+                </span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() =>
+                  copyToClipboard(
+                    '+967772692608',
+                    `${t.common.copied}: +967 772 692 608`
+                  )
+                }
+                className="flex w-full items-center justify-between gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-2 font-mono text-xs text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#10B981]/55 active:scale-[0.99] transition-all"
+              >
+                <span className="text-[#525663] dark:text-[#8E929F]">
+                  {t.about.metadata.phoneLabel}:
+                </span>
+                <span dir="ltr" className="inline-flex items-center gap-1.5 text-[#10B981]">
+                  <span>+967 772 692 608</span>
+                  <Copy className="h-3.5 w-3.5" />
+                </span>
+              </button>
+            </div>
+          </SpotlightCard>
+        </div>
+
+        {/* Bio & Architectural Pillars */}
+        <div className="lg:col-span-7 space-y-6">
+          <SpotlightCard className="rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-6 sm:p-7 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)]">
+            <h2 className="font-display text-2xl sm:text-3xl font-bold tracking-tight leading-snug text-[#0E1015] dark:text-[#F4F3EF]">
+              {t.about.heading}
+            </h2>
+            <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#525663] dark:text-[#8E929F]">
+              {t.about.description1}
+            </p>
+            <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#525663] dark:text-[#8E929F]">
+              {t.about.description2}
+            </p>
+          </SpotlightCard>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {pillars.map((pillar) => {
+              const Icon = pillar.icon;
+              return (
+                <SpotlightCard
+                  key={pillar.index}
+                  className="rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-5 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)] hover:border-[#E07A38]/45 transition-colors"
+                >
+                  <div>
+                    <div className="flex items-center justify-between">
+                      <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-[#E07A38]/35 bg-[#E07A38]/12 text-[#E07A38]">
+                        <Icon className="h-4 w-4" />
+                      </span>
+                      <span className="font-mono text-xs text-[#525663] dark:text-[#8E929F]">
+                        {pillar.index}
+                      </span>
+                    </div>
+                    <h3 className="mt-4 font-display text-base font-bold text-[#0E1015] dark:text-[#F4F3EF]">
+                      {pillar.title}
+                    </h3>
+                    <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#525663] dark:text-[#8E929F]">
+                      {pillar.description}
+                    </p>
+                  </div>
+                </SpotlightCard>
+              );
+            })}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default About;

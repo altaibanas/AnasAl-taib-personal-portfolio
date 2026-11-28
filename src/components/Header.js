@@ -100,10 +100,10 @@ const Header = ({ menuActive, darkTheme, toggleMenu, toggleTheme }) => {
             onClick={openCommandPalette}
             aria-label="Open Command Palette"
             title="Command Palette (Ctrl+K)"
-            className="hidden sm:inline-flex shrink-0 items-center justify-center gap-1.5 h-10 px-2.5 rounded-lg border border-black/[0.09] dark:border-white/[0.08] bg-white/70 dark:bg-[#14171F] font-mono text-[11px] text-[#525663] dark:text-[#8E929F] hover:border-[#E07A38]/60 hover:text-[#E07A38] active:scale-[0.98] transition-all whitespace-nowrap"
+            className="hidden sm:inline-flex shrink-0 items-center justify-center gap-1.5 min-h-[2.5rem] max-w-full px-2.5 py-1.5 rounded-lg border border-black/[0.09] dark:border-white/[0.08] bg-white/70 dark:bg-[#14171F] font-mono text-[11px] leading-snug text-[#525663] dark:text-[#8E929F] hover:border-[#E07A38]/60 hover:text-[#E07A38] active:scale-[0.98] transition-all"
           >
-            <Command className="h-3.5 w-3.5 text-[#E07A38]" />
-            <span>⌘K</span>
+            <Command className="h-3.5 w-3.5 shrink-0 text-[#E07A38]" />
+            <span className="min-w-0">⌘K</span>
           </button>
 
           <LanguageSwitcher />
@@ -151,10 +151,10 @@ const Header = ({ menuActive, darkTheme, toggleMenu, toggleTheme }) => {
                 toggleMenu();
                 openCommandPalette();
               }}
-              className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-black/[0.09] dark:border-white/[0.08] px-2 py-0.5 font-mono text-[10px] text-[#E07A38]"
+              className="inline-flex shrink-0 max-w-full items-center justify-center gap-1.5 rounded-lg border border-black/[0.09] dark:border-white/[0.08] px-2.5 py-1 font-mono text-[10px] leading-snug text-[#E07A38] whitespace-normal break-words text-center"
             >
-              <Command className="h-3 w-3" />
-              <span>{t.nav.command}</span>
+              <Command className="h-3 w-3 shrink-0" />
+              <span className="min-w-0 break-words">{t.nav.command}</span>
             </button>
           </div>
 

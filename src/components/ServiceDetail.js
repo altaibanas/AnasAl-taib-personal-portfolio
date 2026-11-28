@@ -45,10 +45,10 @@ const ServiceDetail = () => {
           </p>
           <Link
             to="/services"
-            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#E07A38] px-5 py-2.5 text-sm font-semibold text-[#07080A]"
+            className="mt-6 inline-flex max-w-full items-center justify-center gap-2 rounded-xl bg-[#E07A38] px-5 py-2.5 text-sm font-semibold leading-snug text-[#07080A] whitespace-normal break-words text-center"
           >
-            <BackArrow className="h-4 w-4" />
-            <span>{t.common.backToServices}</span>
+            <BackArrow className="h-4 w-4 shrink-0" />
+            <span className="min-w-0 break-words">{t.common.backToServices}</span>
           </Link>
         </div>
       </section>
@@ -146,9 +146,9 @@ const ServiceDetail = () => {
                         type="button"
                         onClick={() => setOpenFaq(isOpen ? -1 : idx)}
                         aria-expanded={isOpen}
-                        className="flex w-full items-center justify-between gap-4 text-start text-sm font-semibold text-[#0E1015] dark:text-[#F4F3EF]"
+                        className="flex w-full max-w-full items-center justify-between gap-4 text-start text-sm font-semibold leading-snug text-[#0E1015] dark:text-[#F4F3EF] whitespace-normal break-words"
                       >
-                        <span>{item.q}</span>
+                        <span className="min-w-0 break-words">{item.q}</span>
                         <ChevronDown
                           className={`h-4 w-4 shrink-0 text-[#E07A38] transition-transform duration-200 ${
                             isOpen ? 'rotate-180' : ''
@@ -183,17 +183,17 @@ const ServiceDetail = () => {
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-4 py-3 text-xs font-semibold text-[#07080A] active:scale-[0.98] transition-all"
+                className="inline-flex w-full max-w-full items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-4 py-3 text-xs font-semibold leading-snug text-[#07080A] whitespace-normal break-words text-center active:scale-[0.98] transition-all"
               >
-                <MessageSquare className="h-4 w-4" />
-                <span>{t.common.bookConsultation}</span>
+                <MessageSquare className="h-4 w-4 shrink-0" />
+                <span className="min-w-0 break-words">{t.common.bookConsultation}</span>
               </a>
               <Link
                 to="/contact"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] px-4 py-3 text-xs font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 active:scale-[0.98] transition-all"
+                className="inline-flex w-full max-w-full items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] px-4 py-3 text-xs font-medium leading-snug text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 whitespace-normal break-words text-center active:scale-[0.98] transition-all"
               >
-                <span>{t.services.cta.primary}</span>
-                <ArrowUpRight className="h-3.5 w-3.5" />
+                <span className="min-w-0 break-words">{t.services.cta.primary}</span>
+                <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
               </Link>
             </div>
           </SpotlightCard>

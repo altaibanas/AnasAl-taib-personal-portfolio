@@ -92,16 +92,16 @@ const ArchitectureModal = () => {
                   <button
                     type="button"
                     onClick={() => setActiveNodeIndex(idx)}
-                    className={`relative flex flex-col justify-between rounded-xl border p-3.5 text-start transition-all active:scale-[0.98] ${
+                    className={`relative flex w-full max-w-full min-w-0 flex-col justify-between rounded-xl border p-3.5 text-start leading-snug whitespace-normal break-words transition-all active:scale-[0.98] ${
                       selected
                         ? 'border-[#E07A38] bg-[#E07A38]/12 dark:bg-[#E07A38]/15'
                         : 'border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#14171F] hover:border-[#E07A38]/50'
                     }`}
                   >
-                    <span className="font-mono text-[10px] uppercase tracking-wider text-[#E07A38]">
+                    <span className="min-w-0 break-words font-mono text-[10px] uppercase tracking-wider text-[#E07A38]">
                       0{idx + 1} · {node.layer}
                     </span>
-                    <span className="mt-2 font-display text-xs sm:text-sm font-bold text-[#0E1015] dark:text-[#F4F3EF]">
+                    <span className="mt-2 min-w-0 break-words font-display text-xs sm:text-sm font-bold text-[#0E1015] dark:text-[#F4F3EF]">
                       {node.title}
                     </span>
                     {idx < blueprint.nodes.length - 1 && (
@@ -183,14 +183,14 @@ const ArchitectureModal = () => {
 
         {/* Action Footer */}
         <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-black/[0.09] dark:border-white/[0.08] pt-4">
-          <div className="flex flex-wrap items-center gap-2.5">
+          <div className="flex flex-wrap items-center gap-2.5 max-w-full">
             <button
               type="button"
               onClick={() => openPreview(architectureProject)}
-              className="inline-flex items-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-4 py-2.5 text-xs font-semibold text-[#07080A] whitespace-nowrap active:scale-[0.98] transition-all"
+              className="inline-flex max-w-full items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-4 py-2.5 text-xs font-semibold leading-snug text-[#07080A] whitespace-normal break-words text-center active:scale-[0.98] transition-all"
             >
-              <Monitor className="h-3.5 w-3.5" />
-              <span>{t.common.viewDemo}</span>
+              <Monitor className="h-3.5 w-3.5 shrink-0" />
+              <span className="min-w-0 break-words">{t.common.viewDemo}</span>
             </button>
 
             <a
@@ -199,10 +199,10 @@ const ArchitectureModal = () => {
               )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#ECE9E0] dark:bg-[#14171F] px-3.5 sm:px-4 py-2.5 text-xs font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 active:scale-[0.98] transition-all"
+              className="inline-flex max-w-full items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#ECE9E0] dark:bg-[#14171F] px-3.5 sm:px-4 py-2.5 text-xs font-medium leading-snug text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 whitespace-normal break-words text-center active:scale-[0.98] transition-all"
             >
-              <MessageSquare className="h-3.5 w-3.5 text-[#E07A38]" />
-              <span>{t.common.requestDemo}</span>
+              <MessageSquare className="h-3.5 w-3.5 shrink-0 text-[#E07A38]" />
+              <span className="min-w-0 break-words">{t.common.requestDemo}</span>
             </a>
 
             {architectureProject.githubUrl && (
@@ -210,11 +210,11 @@ const ArchitectureModal = () => {
                 href={architectureProject.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] px-3.5 py-2.5 text-xs font-mono text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF] whitespace-nowrap transition-colors"
+                className="inline-flex max-w-full items-center justify-center gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] px-3.5 py-2.5 text-xs font-mono leading-snug text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF] whitespace-normal break-words text-center transition-colors"
               >
-                <Code2 className="h-3.5 w-3.5 text-[#E07A38]" />
-                <span>GitHub</span>
-                <ArrowRight className="h-3 w-3" />
+                <Code2 className="h-3.5 w-3.5 shrink-0 text-[#E07A38]" />
+                <span className="min-w-0 break-words">GitHub</span>
+                <ArrowRight className="h-3 w-3 shrink-0" />
               </a>
             )}
           </div>
@@ -222,9 +222,9 @@ const ArchitectureModal = () => {
           <button
             type="button"
             onClick={closeArchitecture}
-            className="rounded-xl border border-black/[0.09] dark:border-white/[0.08] px-4 py-2 text-xs font-medium text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF]"
+            className="inline-flex max-w-full items-center justify-center rounded-xl border border-black/[0.09] dark:border-white/[0.08] px-4 py-2 text-xs font-medium leading-snug text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF] whitespace-normal break-words text-center"
           >
-            {t.common.close}
+            <span className="min-w-0 break-words">{t.common.close}</span>
           </button>
         </div>
       </div>

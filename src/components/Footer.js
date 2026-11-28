@@ -158,9 +158,9 @@ const Footer = () => {
                   `${t.common.copied}: anasaltaib96@gmail.com`
                 )
               }
-              className="flex w-full items-center justify-between gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-2 text-xs font-mono text-start text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/55 active:scale-[0.98] transition-all"
+              className="flex w-full max-w-full items-center justify-between gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-2 text-xs font-mono leading-snug text-start text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/55 whitespace-normal active:scale-[0.98] transition-all"
             >
-              <span className="break-all">anasaltaib96@gmail.com</span>
+              <span className="min-w-0 break-all">anasaltaib96@gmail.com</span>
               <Copy className="h-3.5 w-3.5 shrink-0 text-[#E07A38]" />
             </button>
 
@@ -169,9 +169,9 @@ const Footer = () => {
               target="_blank"
               rel="noopener noreferrer"
               dir="ltr"
-              className="flex items-center justify-between gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-2 text-xs font-mono text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#10B981]/55 transition-colors"
+              className="flex w-full max-w-full items-center justify-between gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-2 text-xs font-mono leading-snug text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#10B981]/55 whitespace-normal break-words transition-colors"
             >
-              <span>+967 772 692 608</span>
+              <span className="min-w-0 break-words">+967 772 692 608</span>
               <Phone className="h-3.5 w-3.5 shrink-0 text-[#10B981]" />
             </a>
 
@@ -190,10 +190,10 @@ const Footer = () => {
             type="button"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
             aria-label={t.footer.backToTop}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-1.5 font-mono text-xs text-[#525663] dark:text-[#8E929F] hover:text-[#E07A38] hover:border-[#E07A38]/50 transition-colors"
+            className="inline-flex max-w-full items-center justify-center gap-1.5 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-1.5 font-mono text-xs leading-snug text-[#525663] dark:text-[#8E929F] hover:text-[#E07A38] hover:border-[#E07A38]/50 whitespace-normal break-words text-center transition-colors"
           >
-            <ArrowUp className="h-3.5 w-3.5" />
-            <span>{t.footer.backToTop}</span>
+            <ArrowUp className="h-3.5 w-3.5 shrink-0" />
+            <span className="min-w-0 break-words">{t.footer.backToTop}</span>
           </button>
         </div>
       </div>

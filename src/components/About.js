@@ -84,20 +84,20 @@ const About = () => {
               <a
                 href={`${process.env.PUBLIC_URL}/AnasAl-taibCV.pdf`}
                 download
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-3.5 py-2.5 text-xs font-semibold text-[#07080A] text-center active:scale-[0.98] transition-all"
+                className="inline-flex w-full max-w-full items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-3.5 py-2.5 text-xs font-semibold leading-snug text-[#07080A] whitespace-normal break-words text-center active:scale-[0.98] transition-all"
               >
                 <Download className="h-3.5 w-3.5 shrink-0" />
-                <span>{t.about.downloadCV}</span>
+                <span className="min-w-0 break-words">{t.about.downloadCV}</span>
               </a>
 
               <a
                 href="https://wa.me/967772692608"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#F6F4EE] dark:bg-[#14171F] px-3.5 py-2.5 text-xs font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 text-center active:scale-[0.98] transition-all"
+                className="inline-flex w-full max-w-full items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#F6F4EE] dark:bg-[#14171F] px-3.5 py-2.5 text-xs font-medium leading-snug text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 whitespace-normal break-words text-center active:scale-[0.98] transition-all"
               >
                 <MessageSquare className="h-3.5 w-3.5 shrink-0 text-[#E07A38]" />
-                <span>{t.common.bookConsultation}</span>
+                <span className="min-w-0 break-words">{t.common.bookConsultation}</span>
               </a>
             </div>
           </SpotlightCard>
@@ -134,13 +134,13 @@ const About = () => {
                     `${t.common.copied}: anasaltaib96@gmail.com`
                   )
                 }
-                className="flex flex-wrap w-full items-center justify-between gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-2 font-mono text-xs text-start text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/55 active:scale-[0.99] transition-all"
+                className="flex flex-wrap w-full max-w-full items-center justify-between gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-2 font-mono text-xs leading-snug text-start text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/55 whitespace-normal break-words active:scale-[0.99] transition-all"
               >
-                <span className="text-[#525663] dark:text-[#8E929F]">
+                <span className="min-w-0 break-words text-[#525663] dark:text-[#8E929F]">
                   {t.about.metadata.emailLabel}:
                 </span>
-                <span className="inline-flex items-center gap-1.5 text-[#E07A38] break-all min-w-0">
-                  <span>anasaltaib96@gmail.com</span>
+                <span className="inline-flex max-w-full items-center gap-1.5 text-[#E07A38] min-w-0">
+                  <span className="min-w-0 break-all">anasaltaib96@gmail.com</span>
                   <Copy className="h-3.5 w-3.5 shrink-0" />
                 </span>
               </button>
@@ -153,13 +153,13 @@ const About = () => {
                     `${t.common.copied}: +967 772 692 608`
                   )
                 }
-                className="flex flex-wrap w-full items-center justify-between gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-2 font-mono text-xs text-start text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#10B981]/55 active:scale-[0.99] transition-all"
+                className="flex flex-wrap w-full max-w-full items-center justify-between gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-2 font-mono text-xs leading-snug text-start text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#10B981]/55 whitespace-normal break-words active:scale-[0.99] transition-all"
               >
-                <span className="text-[#525663] dark:text-[#8E929F]">
+                <span className="min-w-0 break-words text-[#525663] dark:text-[#8E929F]">
                   {t.about.metadata.phoneLabel}:
                 </span>
-                <span dir="ltr" className="inline-flex items-center gap-1.5 text-[#10B981]">
-                  <span>+967 772 692 608</span>
+                <span dir="ltr" className="inline-flex max-w-full items-center gap-1.5 text-[#10B981] min-w-0">
+                  <span className="min-w-0 break-words">+967 772 692 608</span>
                   <Copy className="h-3.5 w-3.5 shrink-0" />
                 </span>
               </button>

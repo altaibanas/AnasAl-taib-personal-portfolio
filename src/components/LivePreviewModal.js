@@ -61,7 +61,7 @@ const LivePreviewModal = () => {
           </div>
 
           {/* Viewport Switcher */}
-          <div className="flex items-center gap-1 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#07080A] p-1">
+          <div className="flex flex-wrap items-center gap-1 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#07080A] p-1 max-w-full">
             {viewportOptions.map((opt) => {
               const Icon = opt.icon;
               const active = opt.id === viewport;
@@ -70,28 +70,28 @@ const LivePreviewModal = () => {
                   key={opt.id}
                   type="button"
                   onClick={() => setViewport(opt.id)}
-                  className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 font-mono text-[11px] whitespace-nowrap transition-all ${
+                  className={`inline-flex items-center justify-center gap-1.5 rounded-lg px-2.5 py-1.5 font-mono text-[11px] leading-snug max-w-full whitespace-normal break-words text-center transition-all ${
                     active
                       ? 'bg-[#E07A38] text-[#07080A] font-semibold'
                       : 'text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF]'
                   }`}
                 >
-                  <Icon className="h-3.5 w-3.5" />
-                  <span className="hidden sm:inline">{opt.label}</span>
+                  <Icon className="h-3.5 w-3.5 shrink-0" />
+                  <span className="hidden sm:inline min-w-0 break-words">{opt.label}</span>
                 </button>
               );
             })}
           </div>
 
           {/* External & Close Controls */}
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2 max-w-full">
             <button
               type="button"
               onClick={() => openArchitecture(previewProject)}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-black/[0.1] dark:border-white/[0.1] px-3 py-1.5 font-mono text-[11px] text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 whitespace-nowrap"
+              className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-black/[0.1] dark:border-white/[0.1] px-3 py-1.5 font-mono text-[11px] leading-snug text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 max-w-full whitespace-normal break-words text-center"
             >
-              <Layers className="h-3.5 w-3.5 text-[#E07A38]" />
-              <span className="hidden md:inline">{t.common.inspectArchitecture}</span>
+              <Layers className="h-3.5 w-3.5 shrink-0 text-[#E07A38]" />
+              <span className="hidden md:inline min-w-0 break-words">{t.common.inspectArchitecture}</span>
             </button>
 
             {previewProject.liveUrl && (
@@ -99,10 +99,10 @@ const LivePreviewModal = () => {
                 href={previewProject.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-3.5 py-1.5 text-xs font-semibold text-[#07080A] whitespace-nowrap active:scale-[0.98] transition-all"
+                className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-3.5 py-1.5 text-xs font-semibold leading-snug text-[#07080A] max-w-full whitespace-normal break-words text-center active:scale-[0.98] transition-all"
               >
-                <span>{t.modals.openExternal}</span>
-                <ExternalLink className="h-3.5 w-3.5" />
+                <span className="min-w-0 break-words">{t.modals.openExternal}</span>
+                <ExternalLink className="h-3.5 w-3.5 shrink-0" />
               </a>
             )}
 

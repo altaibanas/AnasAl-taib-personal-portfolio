@@ -202,36 +202,36 @@ const Contact = () => {
                   {lockedBrief}
                 </pre>
 
-                <div className="mt-6 flex flex-wrap items-center gap-2.5">
+                <div className="mt-6 flex flex-wrap items-stretch sm:items-center gap-2.5">
                   <a
                     href={`https://wa.me/967772692608?text=${encodeURIComponent(
                       lockedBrief
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-5 py-3 text-xs sm:text-sm font-semibold text-[#07080A] active:scale-[0.98] transition-all"
+                    className="inline-flex w-full sm:w-auto max-w-full items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-5 py-3 text-xs sm:text-sm font-semibold leading-snug text-[#07080A] whitespace-normal break-words text-center active:scale-[0.98] transition-all"
                   >
                     <MessageSquare className="h-4 w-4 shrink-0" />
-                    <span>{t.contact.configurator.sendWhatsApp}</span>
+                    <span className="min-w-0 break-words">{t.contact.configurator.sendWhatsApp}</span>
                   </a>
 
                   <a
                     href={`mailto:anasaltaib96@gmail.com?subject=${encodeURIComponent(
                       `Project Inquiry: ${systemType}`
                     )}&body=${encodeURIComponent(lockedBrief)}`}
-                    className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#F6F4EE] dark:bg-[#14171F] px-5 py-3 text-xs sm:text-sm font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 active:scale-[0.98] transition-all"
+                    className="inline-flex w-full sm:w-auto max-w-full items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#F6F4EE] dark:bg-[#14171F] px-5 py-3 text-xs sm:text-sm font-medium leading-snug text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 whitespace-normal break-words text-center active:scale-[0.98] transition-all"
                   >
                     <Mail className="h-4 w-4 shrink-0 text-[#E07A38]" />
-                    <span>{t.contact.configurator.sendEmail}</span>
+                    <span className="min-w-0 break-words">{t.contact.configurator.sendEmail}</span>
                   </a>
 
                   <button
                     type="button"
                     onClick={() => setLockedBrief(null)}
-                    className="inline-flex items-center gap-1.5 rounded-xl px-4 py-3 font-mono text-xs text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF]"
+                    className="inline-flex max-w-full items-center justify-center gap-1.5 rounded-xl px-4 py-3 font-mono text-xs leading-snug text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF] whitespace-normal break-words text-center"
                   >
                     <RotateCcw className="h-3.5 w-3.5 shrink-0" />
-                    <span>{t.contact.configurator.editBrief}</span>
+                    <span className="min-w-0 break-words">{t.contact.configurator.editBrief}</span>
                   </button>
                 </div>
               </div>
@@ -247,7 +247,7 @@ const Contact = () => {
                 <h2 className="font-mono text-xs uppercase tracking-wider text-[#E07A38]">
                   {t.contact.configurator.step1Title}
                 </h2>
-                <div className="mt-3 flex flex-wrap gap-2">
+                <div className="mt-3 flex flex-wrap gap-2 max-w-full">
                   {t.contact.configurator.systemTypes.map((type) => {
                     const active = systemType === type;
                     return (
@@ -255,13 +255,13 @@ const Contact = () => {
                         key={type}
                         type="button"
                         onClick={() => setSystemType(type)}
-                        className={`rounded-xl px-3.5 py-2 text-xs sm:text-sm text-start font-medium active:scale-[0.98] transition-all ${
+                        className={`inline-flex max-w-full items-center justify-center rounded-xl px-3.5 py-2 text-xs sm:text-sm leading-snug text-start font-medium whitespace-normal break-words active:scale-[0.98] transition-all ${
                           active
                             ? 'bg-[#E07A38] text-[#07080A] font-semibold'
                             : 'border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/55'
                         }`}
                       >
-                        {type}
+                        <span className="min-w-0 break-words">{type}</span>
                       </button>
                     );
                   })}
@@ -273,7 +273,7 @@ const Contact = () => {
                 <h2 className="font-mono text-xs uppercase tracking-wider text-[#E07A38]">
                   {t.contact.configurator.step2Title}
                 </h2>
-                <div className="mt-3 flex flex-wrap gap-2">
+                <div className="mt-3 flex flex-wrap gap-2 max-w-full">
                   {t.contact.configurator.modules.map((mod) => {
                     const checked = selectedModules.includes(mod);
                     return (
@@ -281,14 +281,14 @@ const Contact = () => {
                         key={mod}
                         type="button"
                         onClick={() => toggleModule(mod)}
-                        className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs sm:text-sm text-start font-medium active:scale-[0.98] transition-all ${
+                        className={`inline-flex max-w-full items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs sm:text-sm leading-snug text-start font-medium whitespace-normal break-words active:scale-[0.98] transition-all ${
                           checked
                             ? 'border border-[#10B981]/45 bg-[#10B981]/12 text-[#10B981]'
                             : 'border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF]'
                         }`}
                       >
                         {checked && <Check className="h-3.5 w-3.5 shrink-0" />}
-                        <span>{mod}</span>
+                        <span className="min-w-0 break-words">{mod}</span>
                       </button>
                     );
                   })}
@@ -305,19 +305,19 @@ const Contact = () => {
                     <div className="mb-2 font-mono text-[11px] text-[#525663] dark:text-[#8E929F]">
                       {t.contact.configurator.budgetLabel}
                     </div>
-                    <div className="flex flex-wrap gap-2">
+                    <div className="flex flex-wrap gap-2 max-w-full">
                       {t.contact.configurator.budgets.map((b) => (
                         <button
                           key={b}
                           type="button"
                           onClick={() => setBudget(b)}
-                          className={`rounded-xl px-3 py-2 font-mono text-xs sm:text-sm text-start active:scale-[0.98] transition-all ${
+                          className={`inline-flex max-w-full items-center justify-center rounded-xl px-3 py-2 font-mono text-xs sm:text-sm leading-snug text-start whitespace-normal break-words active:scale-[0.98] transition-all ${
                             budget === b
                               ? 'bg-[#E07A38] text-[#07080A] font-semibold'
                               : 'border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] text-[#0E1015] dark:text-[#F4F3EF]'
                           }`}
                         >
-                          {b}
+                          <span className="min-w-0 break-words">{b}</span>
                         </button>
                       ))}
                     </div>
@@ -327,19 +327,19 @@ const Contact = () => {
                     <div className="mb-2 font-mono text-[11px] text-[#525663] dark:text-[#8E929F]">
                       {t.contact.configurator.timelineLabel}
                     </div>
-                    <div className="flex flex-wrap gap-2">
+                    <div className="flex flex-wrap gap-2 max-w-full">
                       {t.contact.configurator.timelines.map((tl) => (
                         <button
                           key={tl}
                           type="button"
                           onClick={() => setTimeline(tl)}
-                          className={`rounded-xl px-3 py-2 font-mono text-xs sm:text-sm text-start active:scale-[0.98] transition-all ${
+                          className={`inline-flex max-w-full items-center justify-center rounded-xl px-3 py-2 font-mono text-xs sm:text-sm leading-snug text-start whitespace-normal break-words active:scale-[0.98] transition-all ${
                             timeline === tl
                               ? 'bg-[#E07A38] text-[#07080A] font-semibold'
                               : 'border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] text-[#0E1015] dark:text-[#F4F3EF]'
                           }`}
                         >
-                          {tl}
+                          <span className="min-w-0 break-words">{tl}</span>
                         </button>
                       ))}
                     </div>
@@ -420,10 +420,10 @@ const Contact = () => {
 
                 <button
                   type="submit"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-6 py-3.5 text-sm font-semibold text-[#07080A] active:scale-[0.98] transition-all"
+                  className="inline-flex w-full max-w-full items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-6 py-3.5 text-sm font-semibold leading-snug text-[#07080A] whitespace-normal break-words text-center active:scale-[0.98] transition-all"
                 >
                   <Lock className="h-4 w-4 shrink-0" />
-                  <span>{t.contact.configurator.submit}</span>
+                  <span className="min-w-0 break-words">{t.contact.configurator.submit}</span>
                 </button>
               </div>
             </form>
@@ -440,10 +440,10 @@ const Contact = () => {
               <button
                 type="button"
                 onClick={() => copyToClipboard(livePreviewText, t.common.copied)}
-                className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-2.5 py-1 font-mono text-[11px] text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/55 active:scale-[0.98] transition-all"
+                className="inline-flex shrink-0 max-w-full items-center justify-center gap-1.5 rounded-lg border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-2.5 py-1 font-mono text-[11px] leading-snug text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/55 whitespace-normal break-words text-center active:scale-[0.98] transition-all"
               >
                 <Copy className="h-3 w-3 shrink-0 text-[#E07A38]" />
-                <span>{t.contact.configurator.copyBrief}</span>
+                <span className="min-w-0 break-words">{t.contact.configurator.copyBrief}</span>
               </button>
             </div>
 
@@ -458,20 +458,20 @@ const Contact = () => {
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex w-full sm:w-auto sm:flex-1 items-center justify-center gap-2 rounded-xl border border-[#10B981]/35 bg-[#10B981]/10 px-4 py-2.5 text-xs font-semibold text-[#10B981] hover:bg-[#10B981] hover:text-[#07080A] text-center transition-all"
+                className="inline-flex w-full sm:w-auto sm:flex-1 max-w-full items-center justify-center gap-2 rounded-xl border border-[#10B981]/35 bg-[#10B981]/10 px-4 py-2.5 text-xs font-semibold leading-snug text-[#10B981] hover:bg-[#10B981] hover:text-[#07080A] whitespace-normal break-words text-center transition-all"
               >
                 <MessageSquare className="h-3.5 w-3.5 shrink-0" />
-                <span>{t.contact.configurator.sendWhatsApp}</span>
+                <span className="min-w-0 break-words">{t.contact.configurator.sendWhatsApp}</span>
               </a>
 
               <a
                 href={`mailto:anasaltaib96@gmail.com?subject=${encodeURIComponent(
                   `Project Brief: ${systemType}`
                 )}&body=${encodeURIComponent(livePreviewText)}`}
-                className="inline-flex w-full sm:w-auto sm:flex-1 items-center justify-center gap-2 rounded-xl border border-black/[0.1] dark:border-white/[0.1] bg-[#F6F4EE] dark:bg-[#14171F] px-4 py-2.5 text-xs font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 text-center transition-all"
+                className="inline-flex w-full sm:w-auto sm:flex-1 max-w-full items-center justify-center gap-2 rounded-xl border border-black/[0.1] dark:border-white/[0.1] bg-[#F6F4EE] dark:bg-[#14171F] px-4 py-2.5 text-xs font-medium leading-snug text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 whitespace-normal break-words text-center transition-all"
               >
                 <Mail className="h-3.5 w-3.5 shrink-0 text-[#E07A38]" />
-                <span>{t.contact.configurator.sendEmail}</span>
+                <span className="min-w-0 break-words">{t.contact.configurator.sendEmail}</span>
               </a>
             </div>
           </SpotlightCard>

@@ -87,9 +87,9 @@ const Services = () => {
               <div className="mt-6 pt-4 border-t border-black/[0.07] dark:border-white/[0.07]">
                 <Link
                   to={`/services/${service.id}`}
-                  className="inline-flex w-full items-center justify-between rounded-xl border border-black/[0.1] dark:border-white/[0.1] bg-[#F6F4EE] dark:bg-[#07080A] px-4 py-2.5 text-xs font-semibold text-[#0E1015] dark:text-[#F4F3EF] group-hover:border-[#E07A38]/60 group-hover:text-[#E07A38] active:scale-[0.98] transition-all"
+                  className="inline-flex w-full max-w-full items-center justify-between gap-2 rounded-xl border border-black/[0.1] dark:border-white/[0.1] bg-[#F6F4EE] dark:bg-[#07080A] px-4 py-2.5 text-xs font-semibold leading-snug text-start text-[#0E1015] dark:text-[#F4F3EF] group-hover:border-[#E07A38]/60 group-hover:text-[#E07A38] whitespace-normal break-words active:scale-[0.98] transition-all"
                 >
-                  <span>{t.common.learnMore}</span>
+                  <span className="min-w-0 break-words">{t.common.learnMore}</span>
                   <ArrowUpRight className="h-4 w-4 shrink-0" />
                 </Link>
               </div>
@@ -140,16 +140,16 @@ const Services = () => {
           <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 w-full lg:w-auto">
             <Link
               to="/contact"
-              className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-5 py-3 text-sm font-semibold text-[#07080A] text-center active:scale-[0.98] transition-all"
+              className="inline-flex w-full sm:w-auto max-w-full items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-5 py-3 text-sm font-semibold leading-snug text-[#07080A] whitespace-normal break-words text-center active:scale-[0.98] transition-all"
             >
-              <span>{t.services.cta.primary}</span>
+              <span className="min-w-0 break-words">{t.services.cta.primary}</span>
               <ArrowUpRight className="h-4 w-4 shrink-0" />
             </Link>
             <Link
               to="/portfolio"
-              className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] px-5 py-3 text-sm font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 text-center active:scale-[0.98] transition-all"
+              className="inline-flex w-full sm:w-auto max-w-full items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] px-5 py-3 text-sm font-medium leading-snug text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 whitespace-normal break-words text-center active:scale-[0.98] transition-all"
             >
-              {t.services.cta.secondary}
+              <span className="min-w-0 break-words">{t.services.cta.secondary}</span>
             </Link>
           </div>
         </div>

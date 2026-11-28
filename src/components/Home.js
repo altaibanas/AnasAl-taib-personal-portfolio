@@ -96,9 +96,9 @@ const Home = () => {
             <div className="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
               <Link
                 to="/portfolio"
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-5 sm:px-6 py-3 text-sm font-semibold text-[#07080A] w-full sm:w-auto text-center active:scale-[0.98] transition-all"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-5 sm:px-6 py-3 text-sm font-semibold leading-snug text-[#07080A] w-full sm:w-auto max-w-full whitespace-normal break-words text-center active:scale-[0.98] transition-all"
               >
-                <span>{t.common.exploreWorks}</span>
+                <span className="min-w-0 break-words">{t.common.exploreWorks}</span>
                 <ArrowUpRight className="h-4 w-4 shrink-0" />
               </Link>
 
@@ -106,10 +106,10 @@ const Home = () => {
                 href="https://wa.me/967772692608"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#ECE9E0] dark:bg-[#0E1015] px-5 sm:px-6 py-3 text-sm font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 hover:bg-black/[0.03] dark:hover:bg-[#14171F] w-full sm:w-auto text-center active:scale-[0.98] transition-all"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#ECE9E0] dark:bg-[#0E1015] px-5 sm:px-6 py-3 text-sm font-medium leading-snug text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 hover:bg-black/[0.03] dark:hover:bg-[#14171F] w-full sm:w-auto max-w-full whitespace-normal break-words text-center active:scale-[0.98] transition-all"
               >
                 <MessageSquare className="h-4 w-4 shrink-0 text-[#E07A38]" />
-                <span>{t.common.bookConsultation}</span>
+                <span className="min-w-0 break-words">{t.common.bookConsultation}</span>
               </a>
             </div>
 
@@ -257,33 +257,33 @@ const Home = () => {
                       </div>
                     </div>
 
-                    <div className="flex flex-wrap items-center gap-2 pt-4 border-t border-black/[0.09] dark:border-white/[0.08]">
+                    <div className="flex flex-wrap items-stretch sm:items-center gap-2 pt-4 border-t border-black/[0.09] dark:border-white/[0.08]">
                       <button
                         type="button"
                         onClick={() => openArchitecture(project)}
-                        className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-3.5 sm:px-4 py-2 text-xs font-semibold text-[#07080A] active:scale-[0.98] transition-all"
+                        className="inline-flex max-w-full items-center justify-center gap-1.5 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-3.5 sm:px-4 py-2 text-xs font-semibold leading-snug text-[#07080A] whitespace-normal break-words text-center active:scale-[0.98] transition-all"
                       >
                         <Layers className="h-3.5 w-3.5 shrink-0" />
-                        <span>{t.common.inspectArchitecture}</span>
+                        <span className="min-w-0 break-words">{t.common.inspectArchitecture}</span>
                       </button>
 
                       <button
                         type="button"
                         onClick={() => openPreview(project)}
-                        className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#F6F4EE] dark:bg-[#14171F] px-3.5 sm:px-4 py-2 text-xs font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 active:scale-[0.98] transition-all"
+                        className="inline-flex max-w-full items-center justify-center gap-1.5 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#F6F4EE] dark:bg-[#14171F] px-3.5 sm:px-4 py-2 text-xs font-medium leading-snug text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 whitespace-normal break-words text-center active:scale-[0.98] transition-all"
                       >
                         <Monitor className="h-3.5 w-3.5 shrink-0 text-[#E07A38]" />
-                        <span>{t.common.viewDemo}</span>
+                        <span className="min-w-0 break-words">{t.common.viewDemo}</span>
                       </button>
 
                       <a
                         href={project.githubUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-black/[0.09] dark:border-white/[0.08] px-3.5 py-2 text-xs font-mono text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF] transition-colors"
+                        className="inline-flex max-w-full items-center justify-center gap-1.5 rounded-xl border border-black/[0.09] dark:border-white/[0.08] px-3.5 py-2 text-xs font-mono leading-snug text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF] whitespace-normal break-words text-center transition-colors"
                       >
                         <Code2 className="h-3.5 w-3.5 shrink-0 text-[#E07A38]" />
-                        <span>GitHub</span>
+                        <span className="min-w-0 break-words">GitHub</span>
                       </a>
                     </div>
                   </div>
@@ -327,9 +327,9 @@ const Home = () => {
               </div>
               <Link
                 to={card.to}
-                className="mt-6 inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[#E07A38] hover:text-[#F08C4B]"
+                className="mt-6 inline-flex max-w-full items-center gap-1.5 font-mono text-xs font-medium leading-snug text-[#E07A38] hover:text-[#F08C4B] whitespace-normal break-words"
               >
-                <span>{card.linkText}</span>
+                <span className="min-w-0 break-words">{card.linkText}</span>
                 <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
               </Link>
             </SpotlightCard>

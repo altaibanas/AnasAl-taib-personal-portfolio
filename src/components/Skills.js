@@ -76,15 +76,15 @@ const Skills = () => {
             <button
               type="button"
               onClick={() => setSelectedTech(null)}
-              className="inline-flex items-center gap-1 font-mono text-xs text-[#525663] dark:text-[#8E929F] hover:text-[#E07A38]"
+              className="inline-flex max-w-full items-center justify-center gap-1 font-mono text-xs leading-snug text-[#525663] dark:text-[#8E929F] hover:text-[#E07A38] whitespace-normal break-words text-center"
             >
-              <X className="h-3.5 w-3.5" />
-              <span>{t.skills.filterAll}</span>
+              <X className="h-3.5 w-3.5 shrink-0" />
+              <span className="min-w-0 break-words">{t.skills.filterAll}</span>
             </button>
           )}
         </div>
 
-        <div className="mt-3 flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap gap-2 max-w-full">
           {TECH_FILTER_TAGS.map((item) => {
             const active = selectedTech === item.label;
             return (
@@ -92,13 +92,13 @@ const Skills = () => {
                 key={item.label}
                 type="button"
                 onClick={() => setSelectedTech(active ? null : item.label)}
-                className={`rounded-xl px-3 py-1.5 font-mono text-xs text-start active:scale-[0.98] transition-all ${
+                className={`inline-flex max-w-full items-center justify-center rounded-xl px-3 py-1.5 font-mono text-xs leading-snug text-center whitespace-normal break-words active:scale-[0.98] transition-all ${
                   active
                     ? 'bg-[#E07A38] text-[#07080A] font-semibold'
                     : 'border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/55'
                 }`}
               >
-                {item.label}
+                <span className="min-w-0 break-words">{item.label}</span>
               </button>
             );
           })}
@@ -138,18 +138,18 @@ const Skills = () => {
                       <button
                         type="button"
                         onClick={() => openArchitecture(project)}
-                        className="inline-flex items-center gap-1 rounded-lg bg-[#E07A38]/15 px-2.5 py-1 font-mono text-[10px] font-medium text-[#E07A38] hover:bg-[#E07A38] hover:text-[#07080A] transition-colors"
+                        className="inline-flex max-w-full items-center justify-center gap-1 rounded-lg bg-[#E07A38]/15 px-2.5 py-1 font-mono text-[10px] font-medium leading-snug text-[#E07A38] hover:bg-[#E07A38] hover:text-[#07080A] whitespace-normal break-words text-center transition-colors"
                       >
                         <Layers className="h-3 w-3 shrink-0" />
-                        <span>{t.common.inspectArchitecture}</span>
+                        <span className="min-w-0 break-words">{t.common.inspectArchitecture}</span>
                       </button>
                       <button
                         type="button"
                         onClick={() => openPreview(project)}
-                        className="inline-flex items-center gap-1 rounded-lg border border-black/[0.09] dark:border-white/[0.08] px-2.5 py-1 font-mono text-[10px] text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF]"
+                        className="inline-flex max-w-full items-center justify-center gap-1 rounded-lg border border-black/[0.09] dark:border-white/[0.08] px-2.5 py-1 font-mono text-[10px] leading-snug text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF] whitespace-normal break-words text-center"
                       >
                         <Monitor className="h-3 w-3 shrink-0" />
-                        <span>{t.common.viewDemo}</span>
+                        <span className="min-w-0 break-words">{t.common.viewDemo}</span>
                       </button>
                     </div>
                   </div>
@@ -237,9 +237,9 @@ const Skills = () => {
           </p>
           <Link
             to="/contact"
-            className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-6 py-3 text-sm font-semibold text-[#07080A] text-center active:scale-[0.98] transition-all"
+            className="inline-flex w-full sm:w-auto max-w-full items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-6 py-3 text-sm font-semibold leading-snug text-[#07080A] whitespace-normal break-words text-center active:scale-[0.98] transition-all"
           >
-            <span>{t.skills.cta.button}</span>
+            <span className="min-w-0 break-words">{t.skills.cta.button}</span>
             <ArrowUpRight className="h-4 w-4 shrink-0" />
           </Link>
         </div>

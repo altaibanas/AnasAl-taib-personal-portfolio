@@ -60,13 +60,13 @@ const Home = () => {
   const flagships = CURATED_PROJECTS.filter((project) => project.featured);
 
   return (
-    <div dir={isRTL ? 'rtl' : 'ltr'}>
+    <div dir={isRTL ? 'rtl' : 'ltr'} className="w-full max-w-full overflow-x-hidden">
       {/* Section A: Architectural Telemetry Hero */}
-      <section className="pt-24 pb-12 max-w-6xl mx-auto px-4 sm:px-6 min-h-[calc(100dvh-2rem)] flex flex-col justify-center">
+      <section className="pt-24 pb-12 max-w-6xl mx-auto px-3 sm:px-6 min-h-[calc(100dvh-2rem)] flex flex-col justify-center">
         {/* Live Telemetry Bar */}
-        <div className="mb-5 flex flex-wrap items-center gap-x-3 gap-y-1.5 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0]/70 dark:bg-[#0E1015]/80 px-3.5 py-2 font-mono text-[10px] sm:text-[11px] tracking-wider text-[#525663] dark:text-[#8E929F]">
-          <span className="inline-flex items-center gap-1.5 text-[#10B981]">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#10B981] animate-pulse" />
+        <div className="mb-5 flex flex-wrap items-center gap-x-2 gap-y-1 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0]/70 dark:bg-[#0E1015]/80 px-3 sm:px-3.5 py-2 font-mono text-[10px] sm:text-xs tracking-wider text-[#525663] dark:text-[#8E929F] break-words max-w-full">
+          <span className="inline-flex items-center gap-1.5 text-[#10B981] break-words">
+            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#10B981] animate-pulse" />
             <span>{t.home.telemetryLocation}</span>
           </span>
           <span className="opacity-40">{'//'}</span>
@@ -81,34 +81,34 @@ const Home = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           {/* Executive Copy & Metrics */}
-          <div className="lg:col-span-7 animate-reveal">
-            <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.3rem] font-extrabold tracking-tight leading-[1.12] text-[#0E1015] dark:text-[#F4F3EF]">
+          <div className="lg:col-span-7 min-w-0 animate-reveal">
+            <h1 className="font-display text-2xl sm:text-4xl md:text-5xl lg:text-[3.3rem] font-extrabold tracking-tight leading-tight break-words text-[#0E1015] dark:text-[#F4F3EF]">
               {t.home.headlinePrefix}{' '}
               <span className="text-[#E07A38]">{t.home.headlineAccent}</span>{' '}
               {t.home.headlineSuffix}
             </h1>
 
-            <p className="mt-5 text-base sm:text-lg leading-relaxed text-[#525663] dark:text-[#8E929F] max-w-2xl">
+            <p className="mt-4 sm:mt-5 text-sm sm:text-lg leading-relaxed text-[#525663] dark:text-[#8E929F] max-w-2xl break-words">
               {t.home.subtext}
             </p>
 
             {/* Dual High-Conversion CTAs */}
-            <div className="mt-7 flex flex-wrap items-center gap-3">
+            <div className="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
               <Link
                 to="/portfolio"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-6 py-3 text-sm font-semibold text-[#07080A] whitespace-nowrap active:scale-[0.98] transition-all"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-5 sm:px-6 py-3 text-sm font-semibold text-[#07080A] w-full sm:w-auto text-center active:scale-[0.98] transition-all"
               >
                 <span>{t.common.exploreWorks}</span>
-                <ArrowUpRight className="h-4 w-4" />
+                <ArrowUpRight className="h-4 w-4 shrink-0" />
               </Link>
 
               <a
                 href="https://wa.me/967772692608"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#ECE9E0] dark:bg-[#0E1015] px-6 py-3 text-sm font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 hover:bg-black/[0.03] dark:hover:bg-[#14171F] whitespace-nowrap active:scale-[0.98] transition-all"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#ECE9E0] dark:bg-[#0E1015] px-5 sm:px-6 py-3 text-sm font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 hover:bg-black/[0.03] dark:hover:bg-[#14171F] w-full sm:w-auto text-center active:scale-[0.98] transition-all"
               >
-                <MessageSquare className="h-4 w-4 text-[#E07A38]" />
+                <MessageSquare className="h-4 w-4 shrink-0 text-[#E07A38]" />
                 <span>{t.common.bookConsultation}</span>
               </a>
             </div>
@@ -116,11 +116,11 @@ const Home = () => {
             {/* 4-Column Verified Metrics Grid */}
             <div className="mt-8 pt-6 border-t border-black/[0.09] dark:border-white/[0.08] grid grid-cols-2 sm:grid-cols-4 gap-4">
               {metrics.map((metric) => (
-                <div key={metric.label}>
-                  <div className="font-mono text-xl sm:text-2xl font-semibold tabular-nums text-[#0E1015] dark:text-[#F4F3EF]">
+                <div key={metric.label} className="min-w-0">
+                  <div className="font-mono text-lg sm:text-2xl font-semibold tabular-nums text-[#0E1015] dark:text-[#F4F3EF] break-words">
                     {metric.value}
                   </div>
-                  <div className="mt-1 text-xs text-[#525663] dark:text-[#8E929F] leading-snug">
+                  <div className="mt-1 text-xs text-[#525663] dark:text-[#8E929F] leading-snug break-words">
                     {metric.label}
                   </div>
                 </div>
@@ -129,25 +129,25 @@ const Home = () => {
           </div>
 
           {/* Framed Architectural Portrait Card */}
-          <div className="lg:col-span-5">
-            <SpotlightCard className="relative rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-4 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)]">
+          <div className="lg:col-span-5 w-full min-w-0">
+            <SpotlightCard className="relative w-full max-w-full overflow-hidden rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-4 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)]">
               <div className="relative aspect-[4/4.1] w-full overflow-hidden rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#07080A]">
                 <img
                   src="/images/anas.png"
                   alt={t.nav.brand}
                   className="h-full w-full object-cover object-top"
                 />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#07080A] via-[#07080A]/80 to-transparent p-4">
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#07080A] via-[#07080A]/80 to-transparent p-3.5 sm:p-4">
                   <div className="flex items-center justify-between gap-2">
-                    <div>
-                      <div className="font-display text-sm font-bold text-[#F4F3EF]">
+                    <div className="min-w-0">
+                      <div className="font-display text-sm font-bold text-[#F4F3EF] truncate">
                         {t.home.profileRole}
                       </div>
-                      <div className="font-mono text-[11px] text-[#8E929F]">
+                      <div className="font-mono text-[10.5px] text-[#8E929F] truncate">
                         {t.home.profileSub}
                       </div>
                     </div>
-                    <span className="inline-flex h-2.5 w-2.5 rounded-full bg-[#10B981] ring-4 ring-[#10B981]/20" />
+                    <span className="inline-flex h-2.5 w-2.5 shrink-0 rounded-full bg-[#10B981] ring-4 ring-[#10B981]/20" />
                   </div>
                 </div>
               </div>
@@ -168,25 +168,25 @@ const Home = () => {
       </section>
 
       {/* Section B: Flagship Engineering Case Studies Spotlight */}
-      <section className="relative py-16 border-t border-black/[0.09] dark:border-white/[0.08] max-w-6xl mx-auto px-4 sm:px-6">
-        <Plus className="pointer-events-none absolute -top-2.5 start-4 h-5 w-5 text-[#E07A38]/55" />
-        <Plus className="pointer-events-none absolute -top-2.5 end-4 h-5 w-5 text-[#E07A38]/55" />
+      <section className="relative py-14 sm:py-16 border-t border-black/[0.09] dark:border-white/[0.08] max-w-6xl mx-auto px-3 sm:px-6">
+        <Plus className="pointer-events-none absolute -top-2.5 start-3 sm:start-4 h-5 w-5 text-[#E07A38]/55" />
+        <Plus className="pointer-events-none absolute -top-2.5 end-3 sm:end-4 h-5 w-5 text-[#E07A38]/55" />
 
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-          <div className="max-w-2xl">
-            <h2 className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0E1015] dark:text-[#F4F3EF]">
+          <div className="max-w-2xl min-w-0">
+            <h2 className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0E1015] dark:text-[#F4F3EF] break-words">
               {t.home.spotlight.title}
             </h2>
-            <p className="mt-2 text-sm sm:text-base text-[#525663] dark:text-[#8E929F]">
+            <p className="mt-2 text-sm sm:text-base text-[#525663] dark:text-[#8E929F] break-words">
               {t.home.spotlight.subtitle}
             </p>
           </div>
           <Link
             to="/portfolio"
-            className="inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[#E07A38] hover:text-[#F08C4B] whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[#E07A38] hover:text-[#F08C4B] self-start md:self-auto"
           >
             <span>{t.home.spotlight.viewArchive}</span>
-            <ArrowUpRight className="h-4 w-4" />
+            <ArrowUpRight className="h-4 w-4 shrink-0" />
           </Link>
         </div>
 
@@ -198,7 +198,7 @@ const Home = () => {
               <SpotlightCard
                 as="article"
                 key={project.id}
-                className="group relative rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] overflow-hidden p-5 sm:p-7 lg:p-8 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] hover:border-[#E07A38]/45 transition-colors"
+                className="group relative w-full max-w-full rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] overflow-hidden p-4 sm:p-6 lg:p-8 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] hover:border-[#E07A38]/45 transition-colors"
               >
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
                   {/* Column A: Isolated Visual Preview Container */}
@@ -213,9 +213,9 @@ const Home = () => {
                   </div>
 
                   {/* Column B: Text, Architecture Specs & Actions */}
-                  <div className="lg:col-span-6 min-w-0 relative z-10 flex flex-col justify-between space-y-5">
+                  <div className="lg:col-span-6 w-full min-w-0 relative z-10 flex flex-col justify-between space-y-5">
                     <div>
-                      <div className="flex items-center justify-between gap-2 font-mono text-[11px]">
+                      <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[11px]">
                         <span className="font-semibold text-[#E07A38]">
                           {project.serial} {'//'} {t.common.featured}
                         </span>
@@ -224,11 +224,11 @@ const Home = () => {
                         </span>
                       </div>
 
-                      <h3 className="mt-2 font-display text-xl sm:text-2xl font-bold tracking-tight text-[#0E1015] dark:text-[#F4F3EF]">
+                      <h3 className="mt-2 font-display text-lg sm:text-2xl font-bold tracking-tight text-[#0E1015] dark:text-[#F4F3EF] break-words">
                         {copy.title}
                       </h3>
 
-                      <p className="mt-3 text-sm leading-relaxed text-[#525663] dark:text-[#8E929F]">
+                      <p className="mt-3 text-xs sm:text-sm leading-relaxed text-[#525663] dark:text-[#8E929F] break-words">
                         {copy.description}
                       </p>
 
@@ -257,22 +257,22 @@ const Home = () => {
                       </div>
                     </div>
 
-                    <div className="flex flex-wrap items-center gap-2.5 pt-4 border-t border-black/[0.09] dark:border-white/[0.08]">
+                    <div className="flex flex-wrap items-center gap-2 pt-4 border-t border-black/[0.09] dark:border-white/[0.08]">
                       <button
                         type="button"
                         onClick={() => openArchitecture(project)}
-                        className="inline-flex items-center gap-1.5 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-4 py-2 text-xs font-semibold text-[#07080A] whitespace-nowrap active:scale-[0.98] transition-all"
+                        className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-3.5 sm:px-4 py-2 text-xs font-semibold text-[#07080A] active:scale-[0.98] transition-all"
                       >
-                        <Layers className="h-3.5 w-3.5" />
+                        <Layers className="h-3.5 w-3.5 shrink-0" />
                         <span>{t.common.inspectArchitecture}</span>
                       </button>
 
                       <button
                         type="button"
                         onClick={() => openPreview(project)}
-                        className="inline-flex items-center gap-1.5 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#F6F4EE] dark:bg-[#14171F] px-4 py-2 text-xs font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 whitespace-nowrap active:scale-[0.98] transition-all"
+                        className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#F6F4EE] dark:bg-[#14171F] px-3.5 sm:px-4 py-2 text-xs font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 active:scale-[0.98] transition-all"
                       >
-                        <Monitor className="h-3.5 w-3.5 text-[#E07A38]" />
+                        <Monitor className="h-3.5 w-3.5 shrink-0 text-[#E07A38]" />
                         <span>{t.common.viewDemo}</span>
                       </button>
 
@@ -280,9 +280,9 @@ const Home = () => {
                         href={project.githubUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 rounded-xl border border-black/[0.09] dark:border-white/[0.08] px-3.5 py-2 text-xs font-mono text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF] whitespace-nowrap transition-colors"
+                        className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-black/[0.09] dark:border-white/[0.08] px-3.5 py-2 text-xs font-mono text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF] transition-colors"
                       >
-                        <Code2 className="h-3.5 w-3.5 text-[#E07A38]" />
+                        <Code2 className="h-3.5 w-3.5 shrink-0 text-[#E07A38]" />
                         <span>GitHub</span>
                       </a>
                     </div>
@@ -295,15 +295,15 @@ const Home = () => {
       </section>
 
       {/* Section C: Core Architectural Domains Preview */}
-      <section className="relative py-16 border-t border-black/[0.09] dark:border-white/[0.08] max-w-6xl mx-auto px-4 sm:px-6">
-        <Plus className="pointer-events-none absolute -top-2.5 start-4 h-5 w-5 text-[#E07A38]/55" />
-        <Plus className="pointer-events-none absolute -top-2.5 end-4 h-5 w-5 text-[#E07A38]/55" />
+      <section className="relative py-14 sm:py-16 border-t border-black/[0.09] dark:border-white/[0.08] max-w-6xl mx-auto px-3 sm:px-6">
+        <Plus className="pointer-events-none absolute -top-2.5 start-3 sm:start-4 h-5 w-5 text-[#E07A38]/55" />
+        <Plus className="pointer-events-none absolute -top-2.5 end-3 sm:end-4 h-5 w-5 text-[#E07A38]/55" />
 
         <div className="max-w-2xl">
-          <h2 className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0E1015] dark:text-[#F4F3EF]">
+          <h2 className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0E1015] dark:text-[#F4F3EF] break-words">
             {t.home.domainsPreview.title}
           </h2>
-          <p className="mt-2 text-sm sm:text-base text-[#525663] dark:text-[#8E929F]">
+          <p className="mt-2 text-sm sm:text-base text-[#525663] dark:text-[#8E929F] break-words">
             {t.home.domainsPreview.subtitle}
           </p>
         </div>
@@ -312,7 +312,7 @@ const Home = () => {
           {t.home.domainsPreview.cards.map((card) => (
             <SpotlightCard
               key={card.index}
-              className="rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-6 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)] hover:border-[#E07A38]/45 transition-colors"
+              className="w-full max-w-full overflow-hidden rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-4 sm:p-6 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)] hover:border-[#E07A38]/45 transition-colors"
             >
               <div>
                 <div className="font-mono text-xs font-semibold text-[#E07A38]">
@@ -330,7 +330,7 @@ const Home = () => {
                 className="mt-6 inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[#E07A38] hover:text-[#F08C4B]"
               >
                 <span>{card.linkText}</span>
-                <ArrowUpRight className="h-3.5 w-3.5" />
+                <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
               </Link>
             </SpotlightCard>
           ))}

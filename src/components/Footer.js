@@ -73,7 +73,7 @@ const Footer = () => {
       dir={isRTL ? 'rtl' : 'ltr'}
       className="relative z-10 border-t border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0]/80 dark:bg-[#0E1015]/85 backdrop-blur-md"
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div className="w-full max-w-6xl mx-auto px-3 sm:px-6 py-12 overflow-hidden">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8">
           {/* Brand Summary */}
           <div className="lg:col-span-4 space-y-4">
@@ -158,9 +158,9 @@ const Footer = () => {
                   `${t.common.copied}: anasaltaib96@gmail.com`
                 )
               }
-              className="flex w-full items-center justify-between gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-2 text-xs font-mono text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/55 active:scale-[0.98] transition-all"
+              className="flex w-full items-center justify-between gap-2 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-2 text-xs font-mono text-start text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/55 active:scale-[0.98] transition-all"
             >
-              <span className="truncate">anasaltaib96@gmail.com</span>
+              <span className="break-all">anasaltaib96@gmail.com</span>
               <Copy className="h-3.5 w-3.5 shrink-0 text-[#E07A38]" />
             </button>
 
@@ -205,7 +205,7 @@ const Footer = () => {
         rel="noopener noreferrer"
         aria-label={t.footer.whatsappLabel}
         title={t.footer.whatsappLabel}
-        className="fixed bottom-5 end-5 z-30 inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-[#10B981]/40 bg-[#0E1015] text-[#10B981] shadow-lg shadow-black/40 hover:bg-[#10B981] hover:text-[#07080A] active:scale-[0.96] transition-all"
+        className="fixed bottom-4 end-4 z-40 inline-flex h-11 w-11 sm:h-12 sm:w-12 items-center justify-center rounded-2xl border border-[#10B981]/40 bg-[#0E1015] text-[#10B981] shadow-lg shadow-black/40 hover:bg-[#10B981] hover:text-[#07080A] active:scale-[0.96] transition-all"
       >
         <MessageSquare className="h-5 w-5" />
       </a>

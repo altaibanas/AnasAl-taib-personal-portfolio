@@ -58,13 +58,13 @@ const ServiceDetail = () => {
   return (
     <section
       dir={isRTL ? 'rtl' : 'ltr'}
-      className="pt-28 pb-20 max-w-6xl mx-auto px-4 sm:px-6"
+      className="pt-24 sm:pt-28 pb-20 w-full max-w-6xl mx-auto px-3 sm:px-6 overflow-x-hidden"
     >
       <Link
         to="/services"
         className="inline-flex items-center gap-2 font-mono text-xs text-[#525663] dark:text-[#8E929F] hover:text-[#E07A38] transition-colors"
       >
-        <BackArrow className="h-3.5 w-3.5" />
+        <BackArrow className="h-3.5 w-3.5 shrink-0" />
         <span>{t.common.backToServices}</span>
       </Link>
 
@@ -72,17 +72,17 @@ const ServiceDetail = () => {
         <span className="font-mono text-xs text-[#E07A38]">
           SERVICE BRIEF {'//'} {service.number}
         </span>
-        <h1 className="mt-2 font-display text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.12] text-[#0E1015] dark:text-[#F4F3EF]">
+        <h1 className="mt-2 font-display text-2xl sm:text-5xl font-extrabold tracking-tight leading-tight break-words text-[#0E1015] dark:text-[#F4F3EF]">
           {service.title}
         </h1>
-        <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#525663] dark:text-[#8E929F]">
+        <p className="mt-4 text-sm sm:text-lg leading-relaxed text-[#525663] dark:text-[#8E929F] break-words">
           {service.description}
         </p>
       </div>
 
       <div className="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        <div className="lg:col-span-8 space-y-6">
-          <SpotlightCard className="rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-6 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)]">
+        <div className="lg:col-span-8 min-w-0 w-full space-y-6">
+          <SpotlightCard className="w-full max-w-full overflow-hidden rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-4 sm:p-6 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)]">
             <h2 className="font-display text-lg font-bold text-[#0E1015] dark:text-[#F4F3EF]">
               {t.services.detail.overview}
             </h2>
@@ -168,8 +168,8 @@ const ServiceDetail = () => {
           )}
         </div>
 
-        <aside className="lg:col-span-4 space-y-5">
-          <SpotlightCard className="rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-6 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)]">
+        <aside className="lg:col-span-4 min-w-0 w-full space-y-5">
+          <SpotlightCard className="w-full max-w-full overflow-hidden rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-4 sm:p-6 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)]">
             <h2 className="font-display text-lg font-bold text-[#0E1015] dark:text-[#F4F3EF]">
               {t.services.detail.bookTitle}
             </h2>

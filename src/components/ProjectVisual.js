@@ -49,31 +49,31 @@ const ProjectVisual = ({ project, title, isRTL }) => {
           </span>
         </div>
 
-        <div className="my-2 sm:my-3 grid grid-cols-3 gap-2">
-          <div className="rounded-xl border border-blue-300/15 bg-white/[0.04] p-2 sm:p-2.5">
-            <div className="flex items-center gap-1 text-[9px] sm:text-[10px] font-mono text-blue-300 truncate">
-              <Activity className="h-3 w-3 shrink-0" />
+        <div className="my-2 sm:my-3 grid grid-cols-3 gap-1.5 sm:gap-2">
+          <div className="min-w-0 rounded-xl border border-blue-300/15 bg-white/[0.04] p-1.5 sm:p-2.5">
+            <div className="flex items-center gap-1 text-[8px] sm:text-[10px] font-mono text-blue-300 truncate">
+              <Activity className="h-2.5 w-2.5 sm:h-3 sm:w-3 shrink-0" />
               <span className="truncate">CONCURRENCY</span>
             </div>
-            <div className="mt-1 font-mono text-xs sm:text-base font-bold tabular-nums text-white">
+            <div className="mt-1 font-mono text-[11px] sm:text-base font-bold tabular-nums text-white truncate">
               1,000+ VUs
             </div>
           </div>
-          <div className="rounded-xl border border-blue-300/15 bg-white/[0.04] p-2 sm:p-2.5">
-            <div className="flex items-center gap-1 text-[9px] sm:text-[10px] font-mono text-blue-300 truncate">
-              <Database className="h-3 w-3 shrink-0" />
+          <div className="min-w-0 rounded-xl border border-blue-300/15 bg-white/[0.04] p-1.5 sm:p-2.5">
+            <div className="flex items-center gap-1 text-[8px] sm:text-[10px] font-mono text-blue-300 truncate">
+              <Database className="h-2.5 w-2.5 sm:h-3 sm:w-3 shrink-0" />
               <span className="truncate">P95 LATENCY</span>
             </div>
-            <div className="mt-1 font-mono text-xs sm:text-base font-bold tabular-nums text-white">
+            <div className="mt-1 font-mono text-[11px] sm:text-base font-bold tabular-nums text-white truncate">
               ~22 ms
             </div>
           </div>
-          <div className="rounded-xl border border-blue-300/15 bg-white/[0.04] p-2 sm:p-2.5">
-            <div className="flex items-center gap-1 text-[9px] sm:text-[10px] font-mono text-blue-300 truncate">
-              <Lock className="h-3 w-3 shrink-0" />
+          <div className="min-w-0 rounded-xl border border-blue-300/15 bg-white/[0.04] p-1.5 sm:p-2.5">
+            <div className="flex items-center gap-1 text-[8px] sm:text-[10px] font-mono text-blue-300 truncate">
+              <Lock className="h-2.5 w-2.5 sm:h-3 sm:w-3 shrink-0" />
               <span className="truncate">INTEGRITY</span>
             </div>
-            <div className="mt-1 font-mono text-xs sm:text-base font-bold text-white">
+            <div className="mt-1 font-mono text-[11px] sm:text-base font-bold text-white truncate">
               Zero-Leak
             </div>
           </div>

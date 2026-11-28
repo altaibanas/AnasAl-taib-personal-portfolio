@@ -51,25 +51,25 @@ const Skills = () => {
     <section
       id="skills"
       dir={isRTL ? 'rtl' : 'ltr'}
-      className="pt-28 pb-20 max-w-6xl mx-auto px-4 sm:px-6"
+      className="pt-24 sm:pt-28 pb-20 w-full max-w-6xl mx-auto px-3 sm:px-6 overflow-x-hidden"
     >
       <div className="max-w-3xl animate-reveal">
         <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#E07A38]">
           03 {'//'} {t.nav.skills}
         </span>
-        <h1 className="mt-2 font-display text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.12] text-[#0E1015] dark:text-[#F4F3EF]">
+        <h1 className="mt-2 font-display text-2xl sm:text-5xl font-extrabold tracking-tight leading-tight break-words text-[#0E1015] dark:text-[#F4F3EF]">
           {t.skills.title}
         </h1>
-        <p className="mt-4 text-base sm:text-lg text-[#525663] dark:text-[#8E929F] leading-relaxed">
+        <p className="mt-4 text-sm sm:text-lg text-[#525663] dark:text-[#8E929F] leading-relaxed break-words">
           {t.skills.description}
         </p>
       </div>
 
       {/* Interactive Technology Filter Strip */}
-      <div className="mt-8 rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-4 sm:p-5 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)]">
+      <div className="mt-8 w-full max-w-full overflow-hidden rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-4 sm:p-6 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)]">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[#E07A38]">
-            <Filter className="h-3.5 w-3.5" />
+            <Filter className="h-3.5 w-3.5 shrink-0" />
             <span>{t.skills.filterLabel}</span>
           </div>
           {selectedTech && (
@@ -92,7 +92,7 @@ const Skills = () => {
                 key={item.label}
                 type="button"
                 onClick={() => setSelectedTech(active ? null : item.label)}
-                className={`rounded-xl px-3.5 py-1.5 font-mono text-xs whitespace-nowrap active:scale-[0.98] transition-all ${
+                className={`rounded-xl px-3 py-1.5 font-mono text-xs text-start active:scale-[0.98] transition-all ${
                   active
                     ? 'bg-[#E07A38] text-[#07080A] font-semibold'
                     : 'border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/55'
@@ -107,12 +107,12 @@ const Skills = () => {
         {/* Dynamic Matching Systems Drawer */}
         {selectedTech && (
           <div className="mt-5 border-t border-black/[0.08] dark:border-white/[0.08] pt-4 animate-reveal">
-            <div className="mb-3 flex items-center justify-between font-mono text-xs text-[#525663] dark:text-[#8E929F]">
-              <span>
+            <div className="mb-3 flex items-center justify-between gap-2 font-mono text-xs text-[#525663] dark:text-[#8E929F]">
+              <span className="break-words">
                 {t.skills.matchingProjectsLabel}{' '}
                 <strong className="text-[#E07A38]">{selectedTech}</strong>
               </span>
-              <span className="tabular-nums text-[#10B981]">
+              <span className="tabular-nums text-[#10B981] shrink-0">
                 {String(matchingProjects.length).padStart(2, '0')}
               </span>
             </div>
@@ -123,24 +123,24 @@ const Skills = () => {
                 return (
                   <div
                     key={project.id}
-                    className="flex flex-col justify-between rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#14171F] p-3.5"
+                    className="flex w-full max-w-full overflow-hidden flex-col justify-between rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#14171F] p-3.5"
                   >
                     <div>
                       <div className="font-mono text-[10px] text-[#E07A38]">
                         {project.serial} {'//'} {project.code[language]}
                       </div>
-                      <div className="mt-1 font-display text-sm font-bold text-[#0E1015] dark:text-[#F4F3EF]">
+                      <div className="mt-1 font-display text-sm font-bold text-[#0E1015] dark:text-[#F4F3EF] break-words">
                         {copy.title}
                       </div>
                     </div>
 
-                    <div className="mt-3 flex items-center gap-2 pt-2 border-t border-black/[0.06] dark:border-white/[0.06]">
+                    <div className="mt-3 flex flex-wrap items-center gap-2 pt-2 border-t border-black/[0.06] dark:border-white/[0.06]">
                       <button
                         type="button"
                         onClick={() => openArchitecture(project)}
                         className="inline-flex items-center gap-1 rounded-lg bg-[#E07A38]/15 px-2.5 py-1 font-mono text-[10px] font-medium text-[#E07A38] hover:bg-[#E07A38] hover:text-[#07080A] transition-colors"
                       >
-                        <Layers className="h-3 w-3" />
+                        <Layers className="h-3 w-3 shrink-0" />
                         <span>{t.common.inspectArchitecture}</span>
                       </button>
                       <button
@@ -148,7 +148,7 @@ const Skills = () => {
                         onClick={() => openPreview(project)}
                         className="inline-flex items-center gap-1 rounded-lg border border-black/[0.09] dark:border-white/[0.08] px-2.5 py-1 font-mono text-[10px] text-[#525663] dark:text-[#8E929F] hover:text-[#0E1015] dark:hover:text-[#F4F3EF]"
                       >
-                        <Monitor className="h-3 w-3" />
+                        <Monitor className="h-3 w-3 shrink-0" />
                         <span>{t.common.viewDemo}</span>
                       </button>
                     </div>
@@ -168,19 +168,19 @@ const Skills = () => {
             <SpotlightCard
               as="article"
               key={domain.index}
-              className="rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-6 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] hover:border-[#E07A38]/45 transition-colors"
+              className="w-full max-w-full overflow-hidden rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-4 sm:p-6 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] hover:border-[#E07A38]/45 transition-colors"
             >
               <div>
                 <div className="flex items-center justify-between gap-3 border-b border-black/[0.07] dark:border-white/[0.08] pb-4">
-                  <div className="flex items-center gap-3">
-                    <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#E07A38]/35 bg-[#E07A38]/12 text-[#E07A38]">
+                  <div className="flex items-center gap-3 min-w-0">
+                    <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#E07A38]/35 bg-[#E07A38]/12 text-[#E07A38]">
                       <Icon className="h-5 w-5" />
                     </span>
-                    <h2 className="font-display text-lg sm:text-xl font-bold tracking-tight text-[#0E1015] dark:text-[#F4F3EF]">
+                    <h2 className="font-display text-base sm:text-xl font-bold tracking-tight text-[#0E1015] dark:text-[#F4F3EF] break-words min-w-0">
                       {domain.title}
                     </h2>
                   </div>
-                  <span className="font-mono text-xs text-[#E07A38] tabular-nums">
+                  <span className="font-mono text-xs text-[#E07A38] tabular-nums shrink-0">
                     {domain.index}
                   </span>
                 </div>
@@ -189,7 +189,7 @@ const Skills = () => {
                   {domain.items.map((item) => (
                     <li
                       key={item}
-                      className="rounded-lg border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-1.5 font-mono text-xs text-[#0E1015] dark:text-[#F4F3EF]"
+                      className="max-w-full break-words rounded-lg border border-black/[0.09] dark:border-white/[0.08] bg-[#F6F4EE] dark:bg-[#07080A] px-3 py-1.5 font-mono text-xs text-[#0E1015] dark:text-[#F4F3EF]"
                     >
                       {item}
                     </li>
@@ -208,7 +208,7 @@ const Skills = () => {
           return (
             <SpotlightCard
               key={item.index}
-              className="rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-5 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)]"
+              className="w-full max-w-full overflow-hidden rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-4 sm:p-6 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)]"
             >
               <div>
                 <div className="flex items-center justify-between">
@@ -217,10 +217,10 @@ const Skills = () => {
                     {item.index}
                   </span>
                 </div>
-                <h3 className="mt-3 font-display text-base font-bold text-[#0E1015] dark:text-[#F4F3EF]">
+                <h3 className="mt-3 font-display text-base font-bold text-[#0E1015] dark:text-[#F4F3EF] break-words">
                   {item.title}
                 </h3>
-                <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#525663] dark:text-[#8E929F]">
+                <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#525663] dark:text-[#8E929F] break-words">
                   {item.description}
                 </p>
               </div>
@@ -230,17 +230,17 @@ const Skills = () => {
       </div>
 
       {/* CTA */}
-      <SpotlightCard className="mt-10 rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-6 sm:p-8 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)]">
+      <SpotlightCard className="mt-10 w-full max-w-full overflow-hidden rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0] dark:bg-[#0E1015] p-4 sm:p-8 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)]">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <p className="text-sm sm:text-base font-medium text-[#0E1015] dark:text-[#F4F3EF]">
+          <p className="text-sm sm:text-base font-medium text-[#0E1015] dark:text-[#F4F3EF] break-words">
             {t.skills.cta.text}
           </p>
           <Link
             to="/contact"
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-6 py-3 text-sm font-semibold text-[#07080A] whitespace-nowrap active:scale-[0.98] transition-all"
+            className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-[#E07A38] hover:bg-[#F08C4B] px-6 py-3 text-sm font-semibold text-[#07080A] text-center active:scale-[0.98] transition-all"
           >
             <span>{t.skills.cta.button}</span>
-            <ArrowUpRight className="h-4 w-4" />
+            <ArrowUpRight className="h-4 w-4 shrink-0" />
           </Link>
         </div>
       </SpotlightCard>

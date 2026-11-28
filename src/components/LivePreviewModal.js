@@ -47,8 +47,8 @@ const LivePreviewModal = () => {
         className="flex h-[90dvh] w-full max-w-6xl flex-col overflow-hidden rounded-2xl border border-black/[0.12] dark:border-white/[0.1] bg-[#F6F4EE] dark:bg-[#0E1015] shadow-2xl animate-reveal"
       >
         {/* Top Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-black/[0.09] dark:border-white/[0.08] px-4 sm:px-6 py-3.5">
-          <div className="min-w-0">
+        <div className="flex flex-wrap items-center justify-between gap-2 sm:gap-3 border-b border-black/[0.09] dark:border-white/[0.08] px-3 sm:px-6 py-3">
+          <div className="min-w-0 flex-1">
             <div className="font-mono text-[10px] uppercase tracking-wider text-[#E07A38]">
               {previewProject.serial} {'//'} {t.modals.livePreviewTitle}
             </div>

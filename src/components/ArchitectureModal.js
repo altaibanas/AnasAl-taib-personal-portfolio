@@ -199,7 +199,7 @@ const ArchitectureModal = () => {
               )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#ECE9E0] dark:bg-[#14171F] px-4 py-2.5 text-xs font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 whitespace-nowrap active:scale-[0.98] transition-all"
+              className="inline-flex items-center gap-2 rounded-xl border border-black/[0.12] dark:border-white/[0.12] bg-[#ECE9E0] dark:bg-[#14171F] px-3.5 sm:px-4 py-2.5 text-xs font-medium text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 active:scale-[0.98] transition-all"
             >
               <MessageSquare className="h-3.5 w-3.5 text-[#E07A38]" />
               <span>{t.common.requestDemo}</span>

@@ -84,10 +84,10 @@ function AppShell({ darkTheme, toggleTheme }) {
       {toast && (
         <div
           role="status"
-          className="fixed bottom-20 end-5 z-50 inline-flex items-center gap-2 rounded-xl border border-[#10B981]/40 bg-[#0E1015] px-4 py-2.5 font-mono text-xs text-[#F4F3EF] shadow-xl animate-reveal"
+          className="fixed bottom-20 end-4 z-50 inline-flex max-w-[calc(100vw-2rem)] items-center gap-2 rounded-xl border border-[#10B981]/40 bg-[#0E1015] px-4 py-2.5 font-mono text-xs text-[#F4F3EF] shadow-xl break-words animate-reveal"
         >
-          <CheckCircle2 className="h-4 w-4 text-[#10B981]" />
-          <span>{toast}</span>
+          <CheckCircle2 className="h-4 w-4 shrink-0 text-[#10B981]" />
+          <span className="break-words">{toast}</span>
         </div>
       )}
     </div>

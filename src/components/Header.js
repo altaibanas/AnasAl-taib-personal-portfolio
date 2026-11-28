@@ -32,28 +32,34 @@ const Header = ({ menuActive, darkTheme, toggleMenu, toggleTheme }) => {
   };
 
   return (
-    <header className="fixed top-4 inset-x-4 z-40 mx-auto max-w-6xl">
+    <header className="fixed top-2.5 sm:top-4 inset-x-2.5 sm:inset-x-4 lg:inset-x-8 max-w-6xl mx-auto z-50 box-border">
       <div
-        className={`flex items-center justify-between gap-2 rounded-2xl border px-3.5 sm:px-5 py-2.5 backdrop-blur-xl transition-all duration-300 ${
+        className={`w-full max-w-full overflow-hidden rounded-2xl border px-2.5 sm:px-5 py-2 sm:py-2.5 flex items-center justify-between gap-1.5 sm:gap-3 backdrop-blur-xl transition-all duration-300 ${
           scrolled
             ? 'border-black/[0.12] dark:border-white/[0.12] bg-[#ECE9E0]/95 dark:bg-[#0E1015]/92 shadow-lg shadow-black/[0.04] dark:shadow-black/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)]'
             : 'border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0]/82 dark:bg-[#0E1015]/82 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)]'
         }`}
       >
-        {/* Brand Monogram & Live Availability */}
-        <div className="flex shrink-0 items-center gap-2.5">
+        {/* Start Brand Block (Compressed cleanly on small mobile viewports) */}
+        <div className="flex items-center gap-1.5 sm:gap-2.5 min-w-0 shrink">
           <Link
             to="/"
-            className="inline-flex items-center gap-2 group whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 sm:gap-2 group min-w-0"
           >
-            <span className="inline-flex items-center rounded-lg border border-[#E07A38]/40 bg-[#E07A38]/15 px-2 py-1 font-mono text-xs font-semibold text-[#E07A38] group-hover:bg-[#E07A38] group-hover:text-[#07080A] transition-colors">
+            <span className="shrink-0 inline-flex items-center rounded-lg border border-[#E07A38]/40 bg-[#E07A38]/15 px-1.5 sm:px-2 py-1 font-mono text-[11px] sm:text-xs font-semibold text-[#E07A38] group-hover:bg-[#E07A38] group-hover:text-[#07080A] transition-colors">
               {t.nav.monogram}
             </span>
-            <span className="font-display text-sm sm:text-base font-bold tracking-tight text-[#0E1015] dark:text-[#F4F3EF]">
+            <span className="font-display text-sm sm:text-base font-bold tracking-tight truncate text-[#0E1015] dark:text-[#F4F3EF]">
               {t.nav.brand}
             </span>
           </Link>
 
+          {/* Compact pulsing indicator on mobile; full availability badge on 2xl+ */}
+          <span
+            aria-hidden="true"
+            title={t.nav.availability}
+            className="md:hidden shrink-0 h-2 w-2 rounded-full bg-emerald-500 animate-pulse"
+          />
           <span
             title={t.nav.availability}
             className="hidden 2xl:inline-flex shrink-0 items-center gap-1.5 rounded-full border border-[#10B981]/30 bg-[#10B981]/10 px-2.5 py-0.5 font-mono text-[10px] font-medium text-[#10B981] whitespace-nowrap"
@@ -64,7 +70,10 @@ const Header = ({ menuActive, darkTheme, toggleMenu, toggleTheme }) => {
         </div>
 
         {/* Desktop Single-Line Navigation */}
-        <nav aria-label="Main Navigation" className="hidden lg:flex shrink-0 items-center gap-0.5 xl:gap-1">
+        <nav
+          aria-label="Main Navigation"
+          className="hidden lg:flex shrink-0 items-center gap-0.5 xl:gap-1"
+        >
           {navItems.map((item) => {
             const active = isActivePath(item.path);
             return (
@@ -84,16 +93,16 @@ const Header = ({ menuActive, darkTheme, toggleMenu, toggleTheme }) => {
           })}
         </nav>
 
-        {/* Command Trigger + Language + Theme */}
-        <div className="flex items-center gap-1.5 sm:gap-2">
+        {/* End Controls Block (Protected shrink-0 on Language, Theme & Hamburger) */}
+        <div className="flex items-center gap-1 sm:gap-2 shrink-0">
           <button
             type="button"
             onClick={openCommandPalette}
             aria-label="Open Command Palette"
             title="Command Palette (Ctrl+K)"
-            className="hidden sm:inline-flex items-center gap-1.5 rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-white/70 dark:bg-[#14171F] px-2.5 py-1.5 font-mono text-[11px] text-[#525663] dark:text-[#8E929F] hover:border-[#E07A38]/60 hover:text-[#E07A38] active:scale-[0.98] transition-all whitespace-nowrap"
+            className="hidden sm:inline-flex shrink-0 items-center justify-center gap-1.5 h-10 px-2.5 rounded-lg border border-black/[0.09] dark:border-white/[0.08] bg-white/70 dark:bg-[#14171F] font-mono text-[11px] text-[#525663] dark:text-[#8E929F] hover:border-[#E07A38]/60 hover:text-[#E07A38] active:scale-[0.98] transition-all whitespace-nowrap"
           >
-            <Command className="h-3 w-3 text-[#E07A38]" />
+            <Command className="h-3.5 w-3.5 text-[#E07A38]" />
             <span>⌘K</span>
           </button>
 
@@ -104,7 +113,7 @@ const Header = ({ menuActive, darkTheme, toggleMenu, toggleTheme }) => {
             onClick={toggleTheme}
             aria-label={t.nav.toggleTheme}
             title={t.nav.toggleTheme}
-            className="inline-flex h-8 w-8 items-center justify-center rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-white/70 dark:bg-[#14171F] text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 active:scale-[0.98] transition-all"
+            className="shrink-0 flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-lg border border-black/[0.09] dark:border-white/[0.08] bg-white/70 dark:bg-[#14171F] text-[#0E1015] dark:text-[#F4F3EF] hover:border-[#E07A38]/60 active:scale-[0.98] transition-all"
           >
             {darkTheme ? (
               <Sun className="h-4 w-4 text-[#E07A38]" strokeWidth={1.75} />
@@ -118,7 +127,7 @@ const Header = ({ menuActive, darkTheme, toggleMenu, toggleTheme }) => {
             onClick={toggleMenu}
             aria-label={menuActive ? 'Close menu' : 'Open menu'}
             aria-expanded={menuActive}
-            className="inline-flex lg:hidden h-8 w-8 items-center justify-center rounded-xl border border-black/[0.09] dark:border-white/[0.08] bg-white/70 dark:bg-[#14171F] text-[#0E1015] dark:text-[#F4F3EF] active:scale-[0.98] transition-all"
+            className="shrink-0 flex lg:hidden items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-lg border border-black/[0.09] dark:border-white/[0.08] bg-white/70 dark:bg-[#14171F] text-[#0E1015] dark:text-[#F4F3EF] active:scale-[0.98] transition-all"
           >
             {menuActive ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -129,12 +138,12 @@ const Header = ({ menuActive, darkTheme, toggleMenu, toggleTheme }) => {
       {menuActive && (
         <div
           dir={isRTL ? 'rtl' : 'ltr'}
-          className="mt-2 rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0]/95 dark:bg-[#0E1015]/95 backdrop-blur-xl p-3 shadow-xl lg:hidden animate-reveal"
+          className="mt-2 w-full max-w-full overflow-hidden rounded-2xl border border-black/[0.09] dark:border-white/[0.08] bg-[#ECE9E0]/95 dark:bg-[#0E1015]/95 backdrop-blur-xl p-3 shadow-xl lg:hidden animate-reveal"
         >
-          <div className="mb-2.5 flex items-center justify-between border-b border-black/[0.06] dark:border-white/[0.06] px-2 pb-2">
+          <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2 border-b border-black/[0.06] dark:border-white/[0.06] px-2 pb-2">
             <span className="inline-flex items-center gap-1.5 font-mono text-[11px] text-[#10B981]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#10B981] animate-pulse" />
-              {t.nav.availability}
+              <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#10B981] animate-pulse" />
+              <span className="truncate">{t.nav.availability}</span>
             </span>
             <button
               type="button"
@@ -142,14 +151,14 @@ const Header = ({ menuActive, darkTheme, toggleMenu, toggleTheme }) => {
                 toggleMenu();
                 openCommandPalette();
               }}
-              className="inline-flex items-center gap-1 rounded-lg border border-black/[0.09] dark:border-white/[0.08] px-2 py-0.5 font-mono text-[10px] text-[#E07A38]"
+              className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-black/[0.09] dark:border-white/[0.08] px-2 py-0.5 font-mono text-[10px] text-[#E07A38]"
             >
               <Command className="h-3 w-3" />
               <span>{t.nav.command}</span>
             </button>
           </div>
 
-          <nav aria-label="Mobile Navigation" className="grid grid-cols-2 gap-1.5">
+          <nav aria-label="Mobile Navigation" className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
             {navItems.map((item) => {
               const active = isActivePath(item.path);
               return (
@@ -157,13 +166,15 @@ const Header = ({ menuActive, darkTheme, toggleMenu, toggleTheme }) => {
                   key={item.path}
                   to={item.path}
                   onClick={toggleMenu}
-                  className={`flex items-center gap-2 rounded-xl px-3 py-2.5 text-sm font-medium transition-colors ${
+                  className={`flex items-center gap-2 min-w-0 rounded-xl px-3 py-2.5 text-sm font-medium transition-colors ${
                     active
                       ? 'bg-[#E07A38]/15 text-[#E07A38] border border-[#E07A38]/30'
                       : 'text-[#0E1015] dark:text-[#F4F3EF] border border-transparent hover:bg-black/[0.04] dark:hover:bg-white/[0.05]'
                   }`}
                 >
-                  <span className="font-mono text-[11px] text-[#E07A38]">{item.idx}</span>
+                  <span className="shrink-0 font-mono text-[11px] text-[#E07A38]">
+                    {item.idx}
+                  </span>
                   <span className="truncate">{item.label}</span>
                 </Link>
               );
